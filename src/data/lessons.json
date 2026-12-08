@@ -1,0 +1,3492 @@
+[
+  {
+    "day": 1,
+    "radical": {
+      "char": "人",
+      "variants": [
+        "亻"
+      ],
+      "hanViet": "nhân",
+      "pinyin": "rén",
+      "meaning": "người",
+      "origin": "Chữ tượng hình: vẽ một người đứng nhìn nghiêng, thân hơi cúi, tay buông về phía trước. Khi đứng bên trái chữ khác, viết gọn thành 亻 (nhân đứng).",
+      "writeAs": "人"
+    },
+    "words": [
+      {
+        "hanzi": "你",
+        "pinyin": "nǐ",
+        "syllables": [
+          "nǐ"
+        ],
+        "hanViet": "nễ",
+        "meaning": "bạn, anh, chị (ngôi thứ 2)",
+        "formation": "亻 (người) + 尔 (nhĩ: ngươi, gợi âm): người đứng trước mặt mình = bạn.",
+        "sentences": [
+          {
+            "hanzi": "你好！",
+            "pinyin": "Nǐ hǎo!",
+            "vi": "Chào bạn!"
+          }
+        ]
+      },
+      {
+        "hanzi": "他",
+        "pinyin": "tā",
+        "syllables": [
+          "tā"
+        ],
+        "hanViet": "tha",
+        "meaning": "anh ấy, ông ấy",
+        "formation": "亻 (người) + 也 (dã, gợi âm): người kia — chỉ người thứ ba là nam.",
+        "sentences": [
+          {
+            "hanzi": "他是学生。",
+            "pinyin": "Tā shì xuésheng.",
+            "vi": "Anh ấy là học sinh."
+          }
+        ]
+      },
+      {
+        "hanzi": "我们",
+        "pinyin": "wǒmen",
+        "syllables": [
+          "wǒ",
+          "men"
+        ],
+        "hanViet": "ngã môn",
+        "meaning": "chúng tôi, chúng ta",
+        "formation": "我: chữ tượng hình, vốn vẽ một thứ vũ khí có răng và cán dài, về sau mượn âm để chỉ 'tôi'. 们 = 亻 (người) + 门 (môn, gợi âm): chỉ số nhiều của người.",
+        "sentences": [
+          {
+            "hanzi": "我们走吧。",
+            "pinyin": "Wǒmen zǒu ba.",
+            "vi": "Chúng ta đi thôi."
+          }
+        ]
+      },
+      {
+        "hanzi": "什么",
+        "pinyin": "shénme",
+        "syllables": [
+          "shén",
+          "me"
+        ],
+        "hanViet": "thập ma",
+        "meaning": "cái gì",
+        "formation": "什 = 亻 (người) + 十 (thập: mười, gợi âm). 么 là giản thể của 麼. Ghép lại, 什么 dùng để hỏi 'cái gì'.",
+        "sentences": [
+          {
+            "hanzi": "这是什么？",
+            "pinyin": "Zhè shì shénme?",
+            "vi": "Đây là cái gì?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "radical": {
+      "char": "口",
+      "variants": [],
+      "hanViet": "khẩu",
+      "pinyin": "kǒu",
+      "meaning": "miệng",
+      "origin": "Chữ tượng hình: vẽ cái miệng đang mở. Trong chữ khác, 口 thường chỉ việc ăn, uống, nói, gọi.",
+      "writeAs": "口"
+    },
+    "words": [
+      {
+        "hanzi": "吃",
+        "pinyin": "chī",
+        "syllables": [
+          "chī"
+        ],
+        "hanViet": "ngật",
+        "meaning": "ăn",
+        "formation": "口 (miệng) + 乞 (khất, gợi âm): việc làm bằng miệng = ăn.",
+        "sentences": [
+          {
+            "hanzi": "你吃饭了吗？",
+            "pinyin": "Nǐ chī fàn le ma?",
+            "vi": "Bạn ăn cơm chưa?"
+          }
+        ]
+      },
+      {
+        "hanzi": "喝",
+        "pinyin": "hē",
+        "syllables": [
+          "hē"
+        ],
+        "hanViet": "hát",
+        "meaning": "uống",
+        "formation": "口 (miệng) + 曷 (hạt, gợi âm): việc làm bằng miệng = uống.",
+        "sentences": [
+          {
+            "hanzi": "我喝水。",
+            "pinyin": "Wǒ hē shuǐ.",
+            "vi": "Tôi uống nước."
+          }
+        ]
+      },
+      {
+        "hanzi": "叫",
+        "pinyin": "jiào",
+        "syllables": [
+          "jiào"
+        ],
+        "hanViet": "khiếu",
+        "meaning": "gọi; tên là",
+        "formation": "口 (miệng) + 丩 (phần gợi âm): dùng miệng gọi to.",
+        "sentences": [
+          {
+            "hanzi": "你叫什么名字？",
+            "pinyin": "Nǐ jiào shénme míngzi?",
+            "vi": "Bạn tên là gì?"
+          }
+        ]
+      },
+      {
+        "hanzi": "吗",
+        "pinyin": "ma",
+        "syllables": [
+          "ma"
+        ],
+        "hanViet": "ma",
+        "meaning": "(trợ từ cuối câu hỏi có/không)",
+        "formation": "口 (miệng) + 马 (mã, gợi âm ma): tiếng thốt ra ở cuối câu hỏi.",
+        "sentences": [
+          {
+            "hanzi": "你好吗？",
+            "pinyin": "Nǐ hǎo ma?",
+            "vi": "Bạn khỏe không?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "radical": {
+      "char": "女",
+      "variants": [],
+      "hanViet": "nữ",
+      "pinyin": "nǚ",
+      "meaning": "phụ nữ",
+      "origin": "Chữ tượng hình: chữ cổ vẽ một người phụ nữ quỳ, hai tay khoanh trước ngực. Trong chữ khác, 女 thường liên quan đến phụ nữ và người trong gia đình.",
+      "writeAs": "女"
+    },
+    "words": [
+      {
+        "hanzi": "好",
+        "pinyin": "hǎo",
+        "syllables": [
+          "hǎo"
+        ],
+        "hanViet": "hảo",
+        "meaning": "tốt, khỏe, được",
+        "formation": "女 (người mẹ) + 子 (đứa con): mẹ bên con — điều tốt đẹp.",
+        "sentences": [
+          {
+            "hanzi": "好吃吗？",
+            "pinyin": "Hǎochī ma?",
+            "vi": "Ngon không?"
+          },
+          {
+            "hanzi": "好的！",
+            "pinyin": "Hǎo de!",
+            "vi": "Được!"
+          }
+        ]
+      },
+      {
+        "hanzi": "她",
+        "pinyin": "tā",
+        "syllables": [
+          "tā"
+        ],
+        "hanViet": "tha",
+        "meaning": "cô ấy, bà ấy",
+        "formation": "女 (phụ nữ) + 也 (gợi âm, như trong 他): người thứ ba là nữ. Đọc giống hệt 他.",
+        "sentences": [
+          {
+            "hanzi": "她是我姐姐。",
+            "pinyin": "Tā shì wǒ jiějie.",
+            "vi": "Cô ấy là chị tôi."
+          }
+        ]
+      },
+      {
+        "hanzi": "妈妈",
+        "pinyin": "māma",
+        "syllables": [
+          "mā",
+          "ma"
+        ],
+        "hanViet": "ma ma",
+        "meaning": "mẹ",
+        "formation": "妈 = 女 (phụ nữ) + 马 (mã, gợi âm ma): người phụ nữ gọi là 'ma' = mẹ.",
+        "sentences": [
+          {
+            "hanzi": "我妈妈很好。",
+            "pinyin": "Wǒ māma hěn hǎo.",
+            "vi": "Mẹ tôi khỏe."
+          }
+        ]
+      },
+      {
+        "hanzi": "姐姐",
+        "pinyin": "jiějie",
+        "syllables": [
+          "jiě",
+          "jie"
+        ],
+        "hanViet": "thư thư",
+        "meaning": "chị gái",
+        "formation": "姐 = 女 (phụ nữ) + 且 (thả, gợi âm): người con gái lớn hơn mình = chị.",
+        "sentences": [
+          {
+            "hanzi": "我有一个姐姐。",
+            "pinyin": "Wǒ yǒu yí ge jiějie.",
+            "vi": "Tôi có một chị gái."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "radical": {
+      "char": "子",
+      "variants": [],
+      "hanViet": "tử",
+      "pinyin": "zǐ",
+      "meaning": "con",
+      "origin": "Chữ tượng hình: vẽ một em bé quấn tã — đầu to, hai tay giơ lên, chân bọc lại thành một nét. 子 đứng cuối từ (như 孩子) đọc nhẹ là zi.",
+      "writeAs": "子"
+    },
+    "words": [
+      {
+        "hanzi": "孩子",
+        "pinyin": "háizi",
+        "syllables": [
+          "hái",
+          "zi"
+        ],
+        "hanViet": "hài tử",
+        "meaning": "con, đứa trẻ",
+        "formation": "孩 = 子 (đứa trẻ) + 亥 (hợi, gợi âm): đứa bé. 子 cuối từ đọc nhẹ zi.",
+        "sentences": [
+          {
+            "hanzi": "她有两个孩子。",
+            "pinyin": "Tā yǒu liǎng ge háizi.",
+            "vi": "Cô ấy có hai đứa con."
+          }
+        ]
+      },
+      {
+        "hanzi": "学生",
+        "pinyin": "xuésheng",
+        "syllables": [
+          "xué",
+          "sheng"
+        ],
+        "hanViet": "học sinh",
+        "meaning": "học sinh, sinh viên",
+        "formation": "学: phần trên viết gọn từ chữ 學, dưới là 子 (đứa trẻ) — trẻ con được dạy dỗ = học. 生 (sinh) vẽ mầm cây mọc lên khỏi mặt đất.",
+        "sentences": [
+          {
+            "hanzi": "你是学生吗？",
+            "pinyin": "Nǐ shì xuésheng ma?",
+            "vi": "Bạn là học sinh à?"
+          }
+        ]
+      },
+      {
+        "hanzi": "儿子",
+        "pinyin": "érzi",
+        "syllables": [
+          "ér",
+          "zi"
+        ],
+        "hanViet": "nhi tử",
+        "meaning": "con trai",
+        "formation": "儿 (nhi): giản thể của 兒, vẽ đứa trẻ có thóp đầu chưa khép. 子 (tử): con. Hai chữ đều chỉ con nhỏ.",
+        "sentences": [
+          {
+            "hanzi": "他儿子三岁。",
+            "pinyin": "Tā érzi sān suì.",
+            "vi": "Con trai anh ấy ba tuổi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "radical": {
+      "char": "日",
+      "variants": [],
+      "hanViet": "nhật",
+      "pinyin": "rì",
+      "meaning": "mặt trời, ngày",
+      "origin": "Chữ tượng hình: vẽ mặt trời tròn có một chấm ở giữa; viết bằng bút lông lâu dần hình tròn thành hình chữ nhật. Trong chữ khác, 日 thường liên quan đến ánh sáng, ngày và thời gian.",
+      "writeAs": "日"
+    },
+    "words": [
+      {
+        "hanzi": "是",
+        "pinyin": "shì",
+        "syllables": [
+          "shì"
+        ],
+        "hanViet": "thị",
+        "meaning": "là, đúng",
+        "formation": "Trên là 日 (mặt trời), dưới là 疋 (biến dạng từ 正: ngay thẳng). Nghĩa gốc là ngay, đúng; nay dùng làm động từ 'là'.",
+        "sentences": [
+          {
+            "hanzi": "我是越南人。",
+            "pinyin": "Wǒ shì Yuènán rén.",
+            "vi": "Tôi là người Việt Nam."
+          }
+        ]
+      },
+      {
+        "hanzi": "明天",
+        "pinyin": "míngtiān",
+        "syllables": [
+          "míng",
+          "tiān"
+        ],
+        "hanViet": "minh thiên",
+        "meaning": "ngày mai",
+        "formation": "明 = 日 (mặt trời) + 月 (mặt trăng): sáng. 天 (thiên): trời, ngày. Ngày sáng tới = ngày mai.",
+        "sentences": [
+          {
+            "hanzi": "明天见！",
+            "pinyin": "Míngtiān jiàn!",
+            "vi": "Mai gặp lại!"
+          }
+        ]
+      },
+      {
+        "hanzi": "昨天",
+        "pinyin": "zuótiān",
+        "syllables": [
+          "zuó",
+          "tiān"
+        ],
+        "hanViet": "tạc thiên",
+        "meaning": "hôm qua",
+        "formation": "昨 = 日 (ngày) + 乍 (sạ, gợi âm): ngày vừa qua. 天: ngày.",
+        "sentences": [
+          {
+            "hanzi": "我昨天很忙。",
+            "pinyin": "Wǒ zuótiān hěn máng.",
+            "vi": "Hôm qua tôi rất bận."
+          }
+        ]
+      },
+      {
+        "hanzi": "早上",
+        "pinyin": "zǎoshang",
+        "syllables": [
+          "zǎo",
+          "shang"
+        ],
+        "hanViet": "tảo thượng",
+        "meaning": "buổi sáng",
+        "formation": "早: 日 (mặt trời) ở trên — mặt trời vừa ló lên = sớm. 上 ở đây chỉ khoảng thời gian.",
+        "sentences": [
+          {
+            "hanzi": "早上好！",
+            "pinyin": "Zǎoshang hǎo!",
+            "vi": "Chào buổi sáng!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "radical": {
+      "char": "月",
+      "variants": [
+        "⺼"
+      ],
+      "hanViet": "nguyệt",
+      "pinyin": "yuè",
+      "meaning": "mặt trăng, tháng; khi đứng bên trái thường là thịt (nhục)",
+      "origin": "Chữ tượng hình: vẽ vầng trăng khuyết. Chữ 肉 (nhục: thịt) khi làm bộ cũng viết giống 月 (⺼), nên 月 đứng bên trái hay bên dưới chữ khác thường liên quan đến cơ thể.",
+      "writeAs": "月"
+    },
+    "words": [
+      {
+        "hanzi": "朋友",
+        "pinyin": "péngyou",
+        "syllables": [
+          "péng",
+          "you"
+        ],
+        "hanViet": "bằng hữu",
+        "meaning": "bạn bè",
+        "formation": "朋: hai chữ 月 đứng cạnh nhau (chữ cổ vẽ hai chuỗi vỏ sò xâu thành cặp) = sóng đôi. 友 = 𠂇 + 又: hai bàn tay cùng hướng = giúp nhau, bạn.",
+        "sentences": [
+          {
+            "hanzi": "我们是好朋友。",
+            "pinyin": "Wǒmen shì hǎo péngyou.",
+            "vi": "Chúng tôi là bạn thân."
+          }
+        ]
+      },
+      {
+        "hanzi": "有",
+        "pinyin": "yǒu",
+        "syllables": [
+          "yǒu"
+        ],
+        "hanViet": "hữu",
+        "meaning": "có",
+        "formation": "Trên là bàn tay (𠂇), dưới là 月 — vốn là ⺼ (thịt): tay cầm miếng thịt = có.",
+        "sentences": [
+          {
+            "hanzi": "你有钱吗？",
+            "pinyin": "Nǐ yǒu qián ma?",
+            "vi": "Bạn có tiền không?"
+          }
+        ]
+      },
+      {
+        "hanzi": "电脑",
+        "pinyin": "diànnǎo",
+        "syllables": [
+          "diàn",
+          "nǎo"
+        ],
+        "hanViet": "điện não",
+        "meaning": "máy tính",
+        "formation": "脑 = ⺼ (cơ thể) + phần bên phải chỉ đầu, sọ: bộ não. 电 (điện). Bộ não chạy bằng điện = máy tính.",
+        "sentences": [
+          {
+            "hanzi": "这是我的电脑。",
+            "pinyin": "Zhè shì wǒ de diànnǎo.",
+            "vi": "Đây là máy tính của tôi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "radical": {
+      "char": "木",
+      "variants": [],
+      "hanViet": "mộc",
+      "pinyin": "mù",
+      "meaning": "cây, gỗ",
+      "origin": "Chữ tượng hình: vẽ một cái cây — nét ngang là cành, nét sổ là thân, hai nét xiên bên dưới là rễ. Trong chữ khác, 木 thường chỉ cây cối hoặc đồ làm bằng gỗ.",
+      "writeAs": "木"
+    },
+    "words": [
+      {
+        "hanzi": "来",
+        "pinyin": "lái",
+        "syllables": [
+          "lái"
+        ],
+        "hanViet": "lai",
+        "meaning": "đến",
+        "formation": "Chữ tượng hình: phồn thể 來 vẽ cây lúa mạch có bông và rễ; được mượn âm để chỉ 'đến'. Dạng giản thể vẫn thấy chữ 木 ở giữa.",
+        "sentences": [
+          {
+            "hanzi": "他明天来。",
+            "pinyin": "Tā míngtiān lái.",
+            "vi": "Ngày mai anh ấy đến."
+          }
+        ]
+      },
+      {
+        "hanzi": "学校",
+        "pinyin": "xuéxiào",
+        "syllables": [
+          "xué",
+          "xiào"
+        ],
+        "hanViet": "học hiệu",
+        "meaning": "trường học",
+        "formation": "校 = 木 (gỗ) + 交 (giao, gợi âm). 学 (học) + 校 = trường học.",
+        "sentences": [
+          {
+            "hanzi": "我去学校。",
+            "pinyin": "Wǒ qù xuéxiào.",
+            "vi": "Tôi đến trường."
+          }
+        ]
+      },
+      {
+        "hanzi": "杯子",
+        "pinyin": "bēizi",
+        "syllables": [
+          "bēi",
+          "zi"
+        ],
+        "hanViet": "bôi tử",
+        "meaning": "cái cốc, cái ly",
+        "formation": "杯 = 木 (gỗ) + 不 (bất, gợi âm): chén cốc thời xưa làm bằng gỗ.",
+        "sentences": [
+          {
+            "hanzi": "这个杯子很好。",
+            "pinyin": "Zhège bēizi hěn hǎo.",
+            "vi": "Cái cốc này tốt lắm."
+          }
+        ]
+      },
+      {
+        "hanzi": "桌子",
+        "pinyin": "zhuōzi",
+        "syllables": [
+          "zhuō",
+          "zi"
+        ],
+        "hanViet": "trác tử",
+        "meaning": "cái bàn",
+        "formation": "桌: phần trên rút từ 卓 (trác: cao, gợi âm) + 木 (gỗ): đồ gỗ đứng cao = cái bàn.",
+        "sentences": [
+          {
+            "hanzi": "杯子在桌子上。",
+            "pinyin": "Bēizi zài zhuōzi shang.",
+            "vi": "Cái cốc ở trên bàn."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "radical": {
+      "char": "水",
+      "variants": [
+        "氵"
+      ],
+      "hanViet": "thủy",
+      "pinyin": "shuǐ",
+      "meaning": "nước",
+      "origin": "Chữ tượng hình: vẽ dòng nước chảy ở giữa, hai bên là các gợn nước. Khi đứng bên trái chữ khác, viết gọn thành ba chấm 氵 (ba chấm thủy).",
+      "writeAs": "水"
+    },
+    "words": [
+      {
+        "hanzi": "水",
+        "pinyin": "shuǐ",
+        "syllables": [
+          "shuǐ"
+        ],
+        "hanViet": "thủy",
+        "meaning": "nước",
+        "formation": "Chữ tượng hình: dòng nước chảy ở giữa, gợn nước hai bên — chính là bộ của hôm nay.",
+        "sentences": [
+          {
+            "hanzi": "我想喝水。",
+            "pinyin": "Wǒ xiǎng hē shuǐ.",
+            "vi": "Tôi muốn uống nước."
+          }
+        ]
+      },
+      {
+        "hanzi": "没有",
+        "pinyin": "méiyǒu",
+        "syllables": [
+          "méi",
+          "yǒu"
+        ],
+        "hanViet": "một hữu",
+        "meaning": "không có; chưa",
+        "formation": "没 = 氵 (nước) + phần bên phải vốn chỉ bàn tay: chìm mất dưới nước = mất, không còn. 有 = có. 没有 = không có.",
+        "sentences": [
+          {
+            "hanzi": "我没有钱。",
+            "pinyin": "Wǒ méiyǒu qián.",
+            "vi": "Tôi không có tiền."
+          }
+        ]
+      },
+      {
+        "hanzi": "汉语",
+        "pinyin": "Hànyǔ",
+        "syllables": [
+          "Hàn",
+          "yǔ"
+        ],
+        "hanViet": "Hán ngữ",
+        "meaning": "tiếng Hán, tiếng Trung",
+        "formation": "汉 = 氵 (nước) + 又 (giản thể thay phần phức tạp của 漢): tên sông Hán. 语 = 讠 (lời nói) + 吾 (ngô, gợi âm): ngôn ngữ.",
+        "sentences": [
+          {
+            "hanzi": "我学汉语。",
+            "pinyin": "Wǒ xué Hànyǔ.",
+            "vi": "Tôi học tiếng Trung."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "radical": {
+      "char": "火",
+      "variants": [
+        "灬"
+      ],
+      "hanViet": "hỏa",
+      "pinyin": "huǒ",
+      "meaning": "lửa",
+      "origin": "Chữ tượng hình: vẽ ngọn lửa bốc lên, hai chấm hai bên là tia lửa. Khi nằm dưới đáy chữ khác, thường viết thành bốn chấm 灬.",
+      "writeAs": "火"
+    },
+    "words": [
+      {
+        "hanzi": "热",
+        "pinyin": "rè",
+        "syllables": [
+          "rè"
+        ],
+        "hanViet": "nhiệt",
+        "meaning": "nóng",
+        "formation": "灬 (lửa) ở dưới + phần trên gợi âm: bị lửa đốt = nóng.",
+        "sentences": [
+          {
+            "hanzi": "今天很热。",
+            "pinyin": "Jīntiān hěn rè.",
+            "vi": "Hôm nay rất nóng."
+          }
+        ]
+      },
+      {
+        "hanzi": "点",
+        "pinyin": "diǎn",
+        "syllables": [
+          "diǎn"
+        ],
+        "hanViet": "điểm",
+        "meaning": "giờ (3点 = 3 giờ); chấm",
+        "formation": "占 (chiêm, gợi âm) + 灬 (bốn chấm). Phồn thể 點 = 黑 (đen) + 占: vết chấm đen; giản thể chỉ giữ lại bốn chấm của 黑.",
+        "sentences": [
+          {
+            "hanzi": "现在三点。",
+            "pinyin": "Xiànzài sān diǎn.",
+            "vi": "Bây giờ là ba giờ."
+          }
+        ]
+      },
+      {
+        "hanzi": "火车",
+        "pinyin": "huǒchē",
+        "syllables": [
+          "huǒ",
+          "chē"
+        ],
+        "hanViet": "hỏa xa",
+        "meaning": "tàu hỏa",
+        "formation": "火 (lửa) + 车 (xe): xe chạy bằng lửa — tàu hơi nước thời đầu.",
+        "sentences": [
+          {
+            "hanzi": "火车来了！",
+            "pinyin": "Huǒchē lái le!",
+            "vi": "Tàu đến rồi!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "radical": {
+      "char": "土",
+      "variants": [],
+      "hanViet": "thổ",
+      "pinyin": "tǔ",
+      "meaning": "đất",
+      "origin": "Chữ tượng hình: chữ cổ vẽ một ụ đất nhô lên khỏi mặt đất (nét ngang dưới). Trong chữ khác, 土 thường liên quan đến đất đai, chỗ ở.",
+      "writeAs": "土"
+    },
+    "words": [
+      {
+        "hanzi": "在",
+        "pinyin": "zài",
+        "syllables": [
+          "zài"
+        ],
+        "hanViet": "tại",
+        "meaning": "ở, đang",
+        "formation": "土 (đất) + phần trên vốn là 才 (tài, gợi âm): có mặt trên mặt đất = ở.",
+        "sentences": [
+          {
+            "hanzi": "你在哪儿？",
+            "pinyin": "Nǐ zài nǎr?",
+            "vi": "Bạn đang ở đâu?"
+          }
+        ]
+      },
+      {
+        "hanzi": "去",
+        "pinyin": "qù",
+        "syllables": [
+          "qù"
+        ],
+        "hanViet": "khứ",
+        "meaning": "đi (rời chỗ này đến chỗ khác)",
+        "formation": "Dạng chữ hiện nay: 土 ở trên, 厶 ở dưới. Chữ cổ thường được giải thích là một người (大) rời khỏi cửa, miệng hố (口); phần trên dần viết thành 土.",
+        "sentences": [
+          {
+            "hanzi": "我们去吃饭吧。",
+            "pinyin": "Wǒmen qù chī fàn ba.",
+            "vi": "Chúng ta đi ăn cơm thôi."
+          }
+        ]
+      },
+      {
+        "hanzi": "坐",
+        "pinyin": "zuò",
+        "syllables": [
+          "zuò"
+        ],
+        "hanViet": "tọa",
+        "meaning": "ngồi; đi (xe)",
+        "formation": "Hai chữ 人 (người) ở trên 土 (đất): hai người ngồi đối diện trên đất = ngồi.",
+        "sentences": [
+          {
+            "hanzi": "请坐！",
+            "pinyin": "Qǐng zuò!",
+            "vi": "Mời ngồi!"
+          }
+        ]
+      },
+      {
+        "hanzi": "块",
+        "pinyin": "kuài",
+        "syllables": [
+          "kuài"
+        ],
+        "hanViet": "khối",
+        "meaning": "đồng (tiền), miếng",
+        "formation": "土 (đất) + 夬 (quyết, gợi âm): một cục đất = miếng, khối. Trong khẩu ngữ còn là đơn vị tiền: 一块 = một đồng.",
+        "sentences": [
+          {
+            "hanzi": "这个三块钱。",
+            "pinyin": "Zhège sān kuài qián.",
+            "vi": "Cái này ba đồng."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "radical": {
+      "char": "心",
+      "variants": [
+        "忄"
+      ],
+      "hanViet": "tâm",
+      "pinyin": "xīn",
+      "meaning": "tim, lòng",
+      "origin": "Chữ tượng hình: chữ cổ vẽ quả tim. Người xưa cho rằng tim là nơi suy nghĩ, nên 心 có mặt trong nhiều chữ chỉ suy nghĩ và tình cảm. Khi đứng bên trái, viết thành 忄 (tâm đứng).",
+      "writeAs": "心"
+    },
+    "words": [
+      {
+        "hanzi": "想",
+        "pinyin": "xiǎng",
+        "syllables": [
+          "xiǎng"
+        ],
+        "hanViet": "tưởng",
+        "meaning": "muốn, nghĩ, nhớ",
+        "formation": "相 (tương, gợi âm) + 心 (lòng): trong lòng nghĩ đến = nghĩ, nhớ, muốn.",
+        "sentences": [
+          {
+            "hanzi": "你想喝什么？",
+            "pinyin": "Nǐ xiǎng hē shénme?",
+            "vi": "Bạn muốn uống gì?"
+          }
+        ]
+      },
+      {
+        "hanzi": "您",
+        "pinyin": "nín",
+        "syllables": [
+          "nín"
+        ],
+        "hanViet": "nâm",
+        "meaning": "ngài (kính trọng)",
+        "formation": "你 (bạn) ở trên + 心 (lòng) ở dưới: gọi người khác với sự kính trọng từ trong lòng.",
+        "sentences": [
+          {
+            "hanzi": "您好！",
+            "pinyin": "Nín hǎo!",
+            "vi": "Chào ông/bà!"
+          }
+        ]
+      },
+      {
+        "hanzi": "怎么",
+        "pinyin": "zěnme",
+        "syllables": [
+          "zěn",
+          "me"
+        ],
+        "hanViet": "chẩm ma",
+        "meaning": "thế nào, sao",
+        "formation": "怎 = 乍 (sạ, gợi âm) + 心 (lòng): trong lòng thắc mắc = thế nào, sao. 么 như trong 什么.",
+        "sentences": [
+          {
+            "hanzi": "怎么了？",
+            "pinyin": "Zěnme le?",
+            "vi": "Sao thế?"
+          },
+          {
+            "hanzi": "你怎么去？",
+            "pinyin": "Nǐ zěnme qù?",
+            "vi": "Bạn đi bằng gì?"
+          }
+        ]
+      },
+      {
+        "hanzi": "忙",
+        "pinyin": "máng",
+        "syllables": [
+          "máng"
+        ],
+        "hanViet": "mang",
+        "meaning": "bận",
+        "formation": "忄 (lòng) + 亡 (vong: mất, gợi âm): lòng như rối mất vì nhiều việc = bận.",
+        "sentences": [
+          {
+            "hanzi": "你忙吗？",
+            "pinyin": "Nǐ máng ma?",
+            "vi": "Bạn có bận không?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "radical": {
+      "char": "手",
+      "variants": [
+        "扌"
+      ],
+      "hanViet": "thủ",
+      "pinyin": "shǒu",
+      "meaning": "tay",
+      "origin": "Chữ tượng hình: vẽ bàn tay với các ngón xòe ra. Khi đứng bên trái chữ khác, viết gọn thành 扌; chữ có 扌 thường chỉ động tác của tay.",
+      "writeAs": "手"
+    },
+    "words": [
+      {
+        "hanzi": "手机",
+        "pinyin": "shǒujī",
+        "syllables": [
+          "shǒu",
+          "jī"
+        ],
+        "hanViet": "thủ cơ",
+        "meaning": "điện thoại di động",
+        "formation": "手 (tay) — chính là bộ hôm nay. 机 (cơ: máy) = 木 + 几. Cái máy cầm tay = điện thoại di động.",
+        "sentences": [
+          {
+            "hanzi": "你有手机吗？",
+            "pinyin": "Nǐ yǒu shǒujī ma?",
+            "vi": "Bạn có điện thoại không?"
+          }
+        ]
+      },
+      {
+        "hanzi": "打",
+        "pinyin": "dǎ",
+        "syllables": [
+          "dǎ"
+        ],
+        "hanViet": "đả",
+        "meaning": "đánh; gọi (điện); chơi (bóng)",
+        "formation": "扌 (tay) + 丁 (đinh, gợi âm): dùng tay đánh, gõ.",
+        "sentences": [
+          {
+            "hanzi": "我给你打电话。",
+            "pinyin": "Wǒ gěi nǐ dǎ diànhuà.",
+            "vi": "Tôi gọi điện cho bạn."
+          }
+        ]
+      },
+      {
+        "hanzi": "找",
+        "pinyin": "zhǎo",
+        "syllables": [
+          "zhǎo"
+        ],
+        "hanViet": "trảo",
+        "meaning": "tìm",
+        "formation": "扌 (tay) + 戈 (qua). Nghĩa 'tìm' là nghĩa có về sau; dễ nhớ: tay (扌) lục lọi để tìm.",
+        "sentences": [
+          {
+            "hanzi": "你找什么？",
+            "pinyin": "Nǐ zhǎo shénme?",
+            "vi": "Bạn tìm gì?"
+          }
+        ]
+      },
+      {
+        "hanzi": "拿",
+        "pinyin": "ná",
+        "syllables": [
+          "ná"
+        ],
+        "hanViet": "nã",
+        "meaning": "cầm, lấy",
+        "formation": "合 (hợp: khép lại) + 手 (tay): khép bàn tay lại = cầm, lấy.",
+        "sentences": [
+          {
+            "hanzi": "我拿杯子。",
+            "pinyin": "Wǒ ná bēizi.",
+            "vi": "Tôi cầm cái cốc."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "radical": {
+      "char": "言",
+      "variants": [
+        "讠"
+      ],
+      "hanViet": "ngôn",
+      "pinyin": "yán",
+      "meaning": "lời nói",
+      "origin": "Chữ cổ thường được giải thích là cái lưỡi thè ra khỏi miệng (口 ở dưới), chỉ lời nói phát ra. Trong giản thể, khi đứng bên trái chữ khác, 言 viết gọn thành 讠; chữ có 讠 thường liên quan đến lời nói.",
+      "writeAs": "言"
+    },
+    "words": [
+      {
+        "hanzi": "谢谢",
+        "pinyin": "xièxie",
+        "syllables": [
+          "xiè",
+          "xie"
+        ],
+        "hanViet": "tạ tạ",
+        "meaning": "cảm ơn",
+        "formation": "谢 = 讠 (lời nói) + 射 (xạ, gợi âm): dùng lời để cảm tạ.",
+        "sentences": [
+          {
+            "hanzi": "谢谢你！",
+            "pinyin": "Xièxie nǐ!",
+            "vi": "Cảm ơn bạn!"
+          }
+        ]
+      },
+      {
+        "hanzi": "请",
+        "pinyin": "qǐng",
+        "syllables": [
+          "qǐng"
+        ],
+        "hanViet": "thỉnh",
+        "meaning": "mời, xin",
+        "formation": "讠 (lời nói) + 青 (thanh, gợi âm qing): dùng lời lẽ để mời, xin.",
+        "sentences": [
+          {
+            "hanzi": "请喝茶。",
+            "pinyin": "Qǐng hē chá.",
+            "vi": "Mời uống trà."
+          }
+        ]
+      },
+      {
+        "hanzi": "说话",
+        "pinyin": "shuōhuà",
+        "syllables": [
+          "shuō",
+          "huà"
+        ],
+        "hanViet": "thuyết thoại",
+        "meaning": "nói, nói chuyện",
+        "formation": "说 = 讠 (lời) + 兑 (đoài, gợi âm): nói. 话 = 讠 (lời) + phần bên phải viết như 舌 (lưỡi): lời nói.",
+        "sentences": [
+          {
+            "hanzi": "他不说话。",
+            "pinyin": "Tā bù shuōhuà.",
+            "vi": "Anh ấy không nói gì."
+          }
+        ]
+      },
+      {
+        "hanzi": "认识",
+        "pinyin": "rènshi",
+        "syllables": [
+          "rèn",
+          "shi"
+        ],
+        "hanViet": "nhận thức",
+        "meaning": "quen, biết (người)",
+        "formation": "认 = 讠 (lời) + 人 (người): nhận ra người. 识 = 讠 (lời) + 只 (giản thể thay phần phức tạp): biết. Cả hai chữ đều có 讠.",
+        "sentences": [
+          {
+            "hanzi": "认识你很高兴。",
+            "pinyin": "Rènshi nǐ hěn gāoxìng.",
+            "vi": "Rất vui được quen bạn."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "radical": {
+      "char": "大",
+      "variants": [],
+      "hanViet": "đại",
+      "pinyin": "dà",
+      "meaning": "lớn",
+      "origin": "Chữ tượng hình: vẽ một người lớn đứng thẳng, dang rộng hai tay hai chân — trông thật to lớn.",
+      "writeAs": "大"
+    },
+    "words": [
+      {
+        "hanzi": "今天",
+        "pinyin": "jīntiān",
+        "syllables": [
+          "jīn",
+          "tiān"
+        ],
+        "hanViet": "kim thiên",
+        "meaning": "hôm nay",
+        "formation": "天 = 一 + 大: chữ cổ vẽ người lớn (大) với cái đầu to — phía trên đầu người là trời. 今 (kim): nay.",
+        "sentences": [
+          {
+            "hanzi": "今天几号？",
+            "pinyin": "Jīntiān jǐ hào?",
+            "vi": "Hôm nay ngày mấy?"
+          }
+        ]
+      },
+      {
+        "hanzi": "太",
+        "pinyin": "tài",
+        "syllables": [
+          "tài"
+        ],
+        "hanViet": "thái",
+        "meaning": "quá, lắm",
+        "formation": "大 (lớn) thêm một chấm: lớn hơn cả lớn = quá.",
+        "sentences": [
+          {
+            "hanzi": "太好了！",
+            "pinyin": "Tài hǎo le!",
+            "vi": "Tuyệt quá!"
+          }
+        ]
+      },
+      {
+        "hanzi": "大家",
+        "pinyin": "dàjiā",
+        "syllables": [
+          "dà",
+          "jiā"
+        ],
+        "hanViet": "đại gia",
+        "meaning": "mọi người",
+        "formation": "大 (lớn): người dang tay chân — chính là bộ hôm nay. 家 (gia): nhà. Cả nhà = mọi người.",
+        "sentences": [
+          {
+            "hanzi": "大家好！",
+            "pinyin": "Dàjiā hǎo!",
+            "vi": "Chào mọi người!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "radical": {
+      "char": "小",
+      "variants": [],
+      "hanViet": "tiểu",
+      "pinyin": "xiǎo",
+      "meaning": "nhỏ",
+      "origin": "Chữ chỉ sự: chữ cổ là ba chấm nhỏ như hạt cát, hạt bụi, để chỉ cái nhỏ bé.",
+      "writeAs": "小"
+    },
+    "words": [
+      {
+        "hanzi": "小",
+        "pinyin": "xiǎo",
+        "syllables": [
+          "xiǎo"
+        ],
+        "hanViet": "tiểu",
+        "meaning": "nhỏ, bé",
+        "formation": "Chữ chỉ sự: ba chấm nhỏ như hạt cát = nhỏ — chính là bộ của hôm nay.",
+        "sentences": [
+          {
+            "hanzi": "我家很小。",
+            "pinyin": "Wǒ jiā hěn xiǎo.",
+            "vi": "Nhà tôi rất nhỏ."
+          }
+        ]
+      },
+      {
+        "hanzi": "多少",
+        "pinyin": "duōshao",
+        "syllables": [
+          "duō",
+          "shao"
+        ],
+        "hanViet": "đa thiểu",
+        "meaning": "bao nhiêu",
+        "formation": "多 = hai chữ 夕 chồng lên nhau: nhiều. 少 = 小 + 丿: ít. Nhiều hay ít? = bao nhiêu.",
+        "sentences": [
+          {
+            "hanzi": "多少钱？",
+            "pinyin": "Duōshao qián?",
+            "vi": "Bao nhiêu tiền?"
+          }
+        ]
+      },
+      {
+        "hanzi": "小时",
+        "pinyin": "xiǎoshí",
+        "syllables": [
+          "xiǎo",
+          "shí"
+        ],
+        "hanViet": "tiểu thời",
+        "meaning": "tiếng đồng hồ",
+        "formation": "小 (nhỏ) + 时 (thời) = 日 (mặt trời, thời gian) + 寸 (giản thể của phần gợi âm 寺). Đơn vị thời gian nhỏ = một tiếng.",
+        "sentences": [
+          {
+            "hanzi": "我学了一个小时。",
+            "pinyin": "Wǒ xué le yí ge xiǎoshí.",
+            "vi": "Tôi đã học một tiếng."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "radical": {
+      "char": "山",
+      "variants": [],
+      "hanViet": "sơn",
+      "pinyin": "shān",
+      "meaning": "núi",
+      "origin": "Chữ tượng hình: vẽ ba đỉnh núi nhô lên, đỉnh giữa cao nhất.",
+      "writeAs": "山"
+    },
+    "words": [
+      {
+        "hanzi": "岁",
+        "pinyin": "suì",
+        "syllables": [
+          "suì"
+        ],
+        "hanViet": "tuế",
+        "meaning": "tuổi",
+        "formation": "Giản thể: 山 (núi) ở trên + 夕 (buổi tối) ở dưới. Phồn thể là 歲; chữ giản thể chỉ giữ hình 山 và 夕.",
+        "sentences": [
+          {
+            "hanzi": "你几岁？",
+            "pinyin": "Nǐ jǐ suì?",
+            "vi": "Con mấy tuổi?"
+          }
+        ]
+      },
+      {
+        "hanzi": "出去",
+        "pinyin": "chūqù",
+        "syllables": [
+          "chū",
+          "qù"
+        ],
+        "hanViet": "xuất khứ",
+        "meaning": "đi ra ngoài",
+        "formation": "出: trông như hai chữ 山 chồng lên nhau, nhưng chữ cổ vẽ bàn chân bước ra khỏi cái hố = ra. 去 = đi.",
+        "sentences": [
+          {
+            "hanzi": "我们出去吧。",
+            "pinyin": "Wǒmen chūqù ba.",
+            "vi": "Chúng ta ra ngoài đi."
+          }
+        ]
+      },
+      {
+        "hanzi": "爬山",
+        "pinyin": "páshān",
+        "syllables": [
+          "pá",
+          "shān"
+        ],
+        "hanViet": "bà sơn",
+        "meaning": "leo núi",
+        "formation": "爬 = 爪 (trảo: móng vuốt) + 巴 (ba, gợi âm): bò, leo bằng tay chân. 山 = núi — chính là bộ hôm nay.",
+        "sentences": [
+          {
+            "hanzi": "明天去爬山吧。",
+            "pinyin": "Míngtiān qù pá shān ba.",
+            "vi": "Mai đi leo núi nhé."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "radical": {
+      "char": "目",
+      "variants": [],
+      "hanViet": "mục",
+      "pinyin": "mù",
+      "meaning": "mắt",
+      "origin": "Chữ tượng hình: vẽ con mắt; chữ cổ nằm ngang, sau được dựng đứng lên cho gọn. Trong chữ khác, 目 thường liên quan đến việc nhìn.",
+      "writeAs": "目"
+    },
+    "words": [
+      {
+        "hanzi": "看",
+        "pinyin": "kàn",
+        "syllables": [
+          "kàn"
+        ],
+        "hanViet": "khán",
+        "meaning": "xem, nhìn",
+        "formation": "Trên là 手 (tay) viết biến dạng, dưới là 目 (mắt): đưa tay lên che trán để nhìn xa.",
+        "sentences": [
+          {
+            "hanzi": "你看！",
+            "pinyin": "Nǐ kàn!",
+            "vi": "Bạn nhìn kìa!"
+          }
+        ]
+      },
+      {
+        "hanzi": "眼睛",
+        "pinyin": "yǎnjing",
+        "syllables": [
+          "yǎn",
+          "jing"
+        ],
+        "hanViet": "nhãn tình",
+        "meaning": "mắt",
+        "formation": "眼 = 目 (mắt) + 艮 (cấn, gợi âm). 睛 = 目 (mắt) + 青 (thanh, gợi âm): con ngươi. Cả hai chữ đều có 目.",
+        "sentences": [
+          {
+            "hanzi": "她的眼睛很大。",
+            "pinyin": "Tā de yǎnjing hěn dà.",
+            "vi": "Mắt cô ấy rất to."
+          }
+        ]
+      },
+      {
+        "hanzi": "睡觉",
+        "pinyin": "shuìjiào",
+        "syllables": [
+          "shuì",
+          "jiào"
+        ],
+        "hanViet": "thụy giác",
+        "meaning": "ngủ",
+        "formation": "睡 = 目 (mắt) + 垂 (thùy: rủ xuống): mắt sụp xuống = ngủ. 觉 có 见 (thấy) ở dưới; trong 睡觉 đọc jiào.",
+        "sentences": [
+          {
+            "hanzi": "我想睡觉。",
+            "pinyin": "Wǒ xiǎng shuìjiào.",
+            "vi": "Tôi muốn đi ngủ."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "radical": {
+      "char": "耳",
+      "variants": [],
+      "hanViet": "nhĩ",
+      "pinyin": "ěr",
+      "meaning": "tai",
+      "origin": "Chữ tượng hình: vẽ cái tai với vành tai và lỗ tai. Trong chữ khác, 耳 thường liên quan đến việc nghe.",
+      "writeAs": "耳"
+    },
+    "words": [
+      {
+        "hanzi": "耳朵",
+        "pinyin": "ěrduo",
+        "syllables": [
+          "ěr",
+          "duo"
+        ],
+        "hanViet": "nhĩ đóa",
+        "meaning": "cái tai",
+        "formation": "耳 vẽ cái tai — chính là bộ hôm nay. 朵 (đóa) đọc nhẹ, chỉ vật rủ xuống như bông hoa; 耳朵 = vành tai.",
+        "sentences": [
+          {
+            "hanzi": "我耳朵疼。",
+            "pinyin": "Wǒ ěrduo téng.",
+            "vi": "Tôi bị đau tai."
+          }
+        ]
+      },
+      {
+        "hanzi": "聊天",
+        "pinyin": "liáotiān",
+        "syllables": [
+          "liáo",
+          "tiān"
+        ],
+        "hanViet": "liêu thiên",
+        "meaning": "trò chuyện, tán gẫu",
+        "formation": "聊 = 耳 (tai) + 卯 (mão, gợi âm). 天 = trời. 聊天 = nói chuyện trên trời dưới đất.",
+        "sentences": [
+          {
+            "hanzi": "我们聊天吧。",
+            "pinyin": "Wǒmen liáotiān ba.",
+            "vi": "Chúng ta nói chuyện đi."
+          }
+        ]
+      },
+      {
+        "hanzi": "最",
+        "pinyin": "zuì",
+        "syllables": [
+          "zuì"
+        ],
+        "hanViet": "tối",
+        "meaning": "nhất",
+        "formation": "Trên là 曰, dưới là 取 (thủ: lấy). 取 = 耳 (tai) + 又 (tay): tay cầm lấy cái tai — người xưa cắt tai địch để lấy công. Bộ 耳 nằm trong 取.",
+        "sentences": [
+          {
+            "hanzi": "我最喜欢茶。",
+            "pinyin": "Wǒ zuì xǐhuan chá.",
+            "vi": "Tôi thích trà nhất."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "radical": {
+      "char": "田",
+      "variants": [],
+      "hanViet": "điền",
+      "pinyin": "tián",
+      "meaning": "ruộng",
+      "origin": "Chữ tượng hình: vẽ một thửa ruộng được chia ô bằng các bờ ruộng.",
+      "writeAs": "田"
+    },
+    "words": [
+      {
+        "hanzi": "男人",
+        "pinyin": "nánrén",
+        "syllables": [
+          "nán",
+          "rén"
+        ],
+        "hanViet": "nam nhân",
+        "meaning": "đàn ông",
+        "formation": "男 = 田 (ruộng) + 力 (sức): người dùng sức làm ruộng = đàn ông. 人 = người.",
+        "sentences": [
+          {
+            "hanzi": "那个男人很高。",
+            "pinyin": "Nàge nánrén hěn gāo.",
+            "vi": "Người đàn ông kia rất cao."
+          }
+        ]
+      },
+      {
+        "hanzi": "意思",
+        "pinyin": "yìsi",
+        "syllables": [
+          "yì",
+          "si"
+        ],
+        "hanViet": "ý tứ",
+        "meaning": "ý nghĩa, ý",
+        "formation": "意 = 音 (âm thanh) + 心 (lòng): tiếng lòng = ý. 思 = 田 + 心: phần trên vốn là thóp đầu (囟), về sau viết thành 田 — đầu và tim cùng suy nghĩ.",
+        "sentences": [
+          {
+            "hanzi": "这是什么意思？",
+            "pinyin": "Zhè shì shénme yìsi?",
+            "vi": "Cái này nghĩa là gì?"
+          }
+        ]
+      },
+      {
+        "hanzi": "画",
+        "pinyin": "huà",
+        "syllables": [
+          "huà"
+        ],
+        "hanViet": "họa",
+        "meaning": "vẽ; bức tranh",
+        "formation": "Phồn thể 畫: tay cầm bút (聿) vạch ranh giới quanh thửa ruộng (田). Giản thể giữ 田 ở giữa, có khung bao quanh.",
+        "sentences": [
+          {
+            "hanzi": "我喜欢画画。",
+            "pinyin": "Wǒ xǐhuan huà huà.",
+            "vi": "Tôi thích vẽ tranh."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "radical": {
+      "char": "力",
+      "variants": [],
+      "hanViet": "lực",
+      "pinyin": "lì",
+      "meaning": "sức",
+      "origin": "Chữ tượng hình: chữ cổ thường được hiểu là vẽ cái cày thô sơ — việc phải dùng sức. Trong chữ khác, 力 chỉ sức lực.",
+      "writeAs": "力"
+    },
+    "words": [
+      {
+        "hanzi": "运动",
+        "pinyin": "yùndòng",
+        "syllables": [
+          "yùn",
+          "dòng"
+        ],
+        "hanViet": "vận động",
+        "meaning": "thể thao, vận động",
+        "formation": "动 = 云 (giản thể thay phần gợi âm) + 力 (sức): dùng sức = động. 运 = 辶 (đi) + 云: chuyển đi.",
+        "sentences": [
+          {
+            "hanzi": "你喜欢运动吗？",
+            "pinyin": "Nǐ xǐhuan yùndòng ma?",
+            "vi": "Bạn thích thể thao không?"
+          }
+        ]
+      },
+      {
+        "hanzi": "帮助",
+        "pinyin": "bāngzhù",
+        "syllables": [
+          "bāng",
+          "zhù"
+        ],
+        "hanViet": "bang trợ",
+        "meaning": "giúp đỡ",
+        "formation": "助 = 且 (thả, gợi âm) + 力 (sức): góp sức = giúp. 帮 = 邦 (bang, gợi âm) + 巾 (khăn).",
+        "sentences": [
+          {
+            "hanzi": "谢谢你的帮助！",
+            "pinyin": "Xièxie nǐ de bāngzhù!",
+            "vi": "Cảm ơn bạn đã giúp đỡ!"
+          }
+        ]
+      },
+      {
+        "hanzi": "努力",
+        "pinyin": "nǔlì",
+        "syllables": [
+          "nǔ",
+          "lì"
+        ],
+        "hanViet": "nỗ lực",
+        "meaning": "cố gắng, chăm chỉ",
+        "formation": "努 = 奴 (nô, gợi âm) + 力 (sức): dồn sức. 力 = sức — chính là bộ hôm nay.",
+        "sentences": [
+          {
+            "hanzi": "他学习很努力。",
+            "pinyin": "Tā xuéxí hěn nǔlì.",
+            "vi": "Anh ấy học rất chăm."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "radical": {
+      "char": "宀",
+      "variants": [],
+      "hanViet": "miên",
+      "pinyin": "mián",
+      "meaning": "mái nhà",
+      "origin": "Chữ tượng hình: vẽ mái nhà nhìn từ bên cạnh, có nóc ở trên. Chữ có 宀 ở trên thường liên quan đến nhà cửa.",
+      "writeAs": "宀"
+    },
+    "words": [
+      {
+        "hanzi": "家",
+        "pinyin": "jiā",
+        "syllables": [
+          "jiā"
+        ],
+        "hanViet": "gia",
+        "meaning": "nhà, gia đình",
+        "formation": "宀 (mái nhà) + 豕 (thỉ: con lợn): dưới mái nhà có nuôi lợn = nơi một gia đình sinh sống.",
+        "sentences": [
+          {
+            "hanzi": "我家有四个人。",
+            "pinyin": "Wǒ jiā yǒu sì ge rén.",
+            "vi": "Nhà tôi có bốn người."
+          }
+        ]
+      },
+      {
+        "hanzi": "便宜",
+        "pinyin": "piányi",
+        "syllables": [
+          "pián",
+          "yi"
+        ],
+        "hanViet": "tiện nghi",
+        "meaning": "rẻ",
+        "formation": "宜 = 宀 (mái nhà) + 且: vừa phải, thích hợp. 便 = 亻 + 更: thuận tiện. Hán Việt là 'tiện nghi' nhưng nghĩa là rẻ; 便 ở đây đọc pián.",
+        "sentences": [
+          {
+            "hanzi": "这个很便宜。",
+            "pinyin": "Zhège hěn piányi.",
+            "vi": "Cái này rẻ lắm."
+          }
+        ]
+      },
+      {
+        "hanzi": "客气",
+        "pinyin": "kèqi",
+        "syllables": [
+          "kè",
+          "qi"
+        ],
+        "hanViet": "khách khí",
+        "meaning": "khách sáo",
+        "formation": "客 = 宀 (mái nhà) + 各 (các, gợi âm): người đến nhà = khách. 气 = hơi, khí. 不客气 = đừng khách sáo.",
+        "sentences": [
+          {
+            "hanzi": "不客气！",
+            "pinyin": "Bú kèqi!",
+            "vi": "Không có gì!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "radical": {
+      "char": "門",
+      "variants": [
+        "门"
+      ],
+      "hanViet": "môn",
+      "pinyin": "mén",
+      "meaning": "cửa",
+      "origin": "Chữ tượng hình: vẽ cánh cửa đôi, mỗi bên một cánh. Giản thể viết gọn thành 门. Trong chữ khác, 门 có khi chỉ cửa, có khi chỉ gợi âm (như trong 们, 问).",
+      "writeAs": "门"
+    },
+    "words": [
+      {
+        "hanzi": "问",
+        "pinyin": "wèn",
+        "syllables": [
+          "wèn"
+        ],
+        "hanViet": "vấn",
+        "meaning": "hỏi",
+        "formation": "门 (cửa, gợi âm) + 口 (miệng): đứng ở cửa mở miệng hỏi.",
+        "sentences": [
+          {
+            "hanzi": "请问，这是哪儿？",
+            "pinyin": "Qǐngwèn, zhè shì nǎr?",
+            "vi": "Xin hỏi, đây là đâu?"
+          }
+        ]
+      },
+      {
+        "hanzi": "时间",
+        "pinyin": "shíjiān",
+        "syllables": [
+          "shí",
+          "jiān"
+        ],
+        "hanViet": "thời gian",
+        "meaning": "thời gian",
+        "formation": "间 = 门 (cửa) + 日 (mặt trời): ánh nắng lọt qua khe cửa = khoảng giữa. 时 = 日 + 寸: giờ, lúc.",
+        "sentences": [
+          {
+            "hanzi": "你有时间吗？",
+            "pinyin": "Nǐ yǒu shíjiān ma?",
+            "vi": "Bạn có thời gian không?"
+          }
+        ]
+      },
+      {
+        "hanzi": "门口",
+        "pinyin": "ménkǒu",
+        "syllables": [
+          "mén",
+          "kǒu"
+        ],
+        "hanViet": "môn khẩu",
+        "meaning": "cửa ra vào",
+        "formation": "门 vẽ hai cánh cửa — chính là bộ hôm nay. 口 = miệng, lối vào. 门口 = chỗ cửa ra vào.",
+        "sentences": [
+          {
+            "hanzi": "我在门口等你。",
+            "pinyin": "Wǒ zài ménkǒu děng nǐ.",
+            "vi": "Tôi đợi bạn ở cửa."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "radical": {
+      "char": "足",
+      "variants": [
+        "⻊"
+      ],
+      "hanViet": "túc",
+      "pinyin": "zú",
+      "meaning": "chân",
+      "origin": "Chữ tượng hình: phần trên (口) là đầu gối, phần dưới là bàn chân. Khi đứng bên trái chữ khác, viết thành ⻊ (nét cuối thành nét hất); chữ có ⻊ thường liên quan đến chân và đi lại.",
+      "writeAs": "足"
+    },
+    "words": [
+      {
+        "hanzi": "路",
+        "pinyin": "lù",
+        "syllables": [
+          "lù"
+        ],
+        "hanViet": "lộ",
+        "meaning": "đường",
+        "formation": "⻊ (chân) + 各 (các, gợi âm): nơi bàn chân đi qua = con đường.",
+        "sentences": [
+          {
+            "hanzi": "我不认识路。",
+            "pinyin": "Wǒ bú rènshi lù.",
+            "vi": "Tôi không biết đường."
+          }
+        ]
+      },
+      {
+        "hanzi": "跑步",
+        "pinyin": "pǎobù",
+        "syllables": [
+          "pǎo",
+          "bù"
+        ],
+        "hanViet": "bào bộ",
+        "meaning": "chạy bộ",
+        "formation": "跑 = ⻊ (chân) + 包 (bao, gợi âm): chạy. 步 (bộ): bước chân.",
+        "sentences": [
+          {
+            "hanzi": "我早上跑步。",
+            "pinyin": "Wǒ zǎoshang pǎobù.",
+            "vi": "Tôi chạy bộ buổi sáng."
+          }
+        ]
+      },
+      {
+        "hanzi": "足球",
+        "pinyin": "zúqiú",
+        "syllables": [
+          "zú",
+          "qiú"
+        ],
+        "hanViet": "túc cầu",
+        "meaning": "bóng đá",
+        "formation": "足 (chân) — chính là bộ hôm nay. 球 = 王 (ngọc) + 求 (cầu, gợi âm): quả cầu. Quả cầu đá bằng chân = bóng đá.",
+        "sentences": [
+          {
+            "hanzi": "他喜欢踢足球。",
+            "pinyin": "Tā xǐhuan tī zúqiú.",
+            "vi": "Anh ấy thích đá bóng."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "radical": {
+      "char": "走",
+      "variants": [],
+      "hanViet": "tẩu",
+      "pinyin": "zǒu",
+      "meaning": "đi, chạy",
+      "origin": "Chữ cổ vẽ một người vung tay chạy (phần trên) và bàn chân (止) bên dưới. Nghĩa gốc là chạy; tiếng Hán hiện đại dùng 走 với nghĩa đi bộ, rời đi.",
+      "writeAs": "走"
+    },
+    "words": [
+      {
+        "hanzi": "走",
+        "pinyin": "zǒu",
+        "syllables": [
+          "zǒu"
+        ],
+        "hanViet": "tẩu",
+        "meaning": "đi (bộ); rời đi",
+        "formation": "Chữ cổ: người vung tay chạy (phần trên) và bàn chân (止) bên dưới — chính là bộ hôm nay.",
+        "sentences": [
+          {
+            "hanzi": "我走了！",
+            "pinyin": "Wǒ zǒu le!",
+            "vi": "Tôi đi đây!"
+          }
+        ]
+      },
+      {
+        "hanzi": "起床",
+        "pinyin": "qǐchuáng",
+        "syllables": [
+          "qǐ",
+          "chuáng"
+        ],
+        "hanViet": "khởi sàng",
+        "meaning": "thức dậy, ra khỏi giường",
+        "formation": "起 = 走 (đi) + 己 (kỷ, gợi âm): đứng dậy. 床 = 广 (mái nhà) + 木 (gỗ): cái giường.",
+        "sentences": [
+          {
+            "hanzi": "你几点起床？",
+            "pinyin": "Nǐ jǐ diǎn qǐchuáng?",
+            "vi": "Bạn mấy giờ dậy?"
+          }
+        ]
+      },
+      {
+        "hanzi": "超市",
+        "pinyin": "chāoshì",
+        "syllables": [
+          "chāo",
+          "shì"
+        ],
+        "hanViet": "siêu thị",
+        "meaning": "siêu thị",
+        "formation": "超 = 走 (đi) + 召 (triệu, gợi âm): vượt qua. 市 (thị): chợ.",
+        "sentences": [
+          {
+            "hanzi": "我去超市买菜。",
+            "pinyin": "Wǒ qù chāoshì mǎi cài.",
+            "vi": "Tôi đi siêu thị mua đồ ăn."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "radical": {
+      "char": "食",
+      "variants": [
+        "饣"
+      ],
+      "hanViet": "thực",
+      "pinyin": "shí",
+      "meaning": "ăn",
+      "origin": "Chữ cổ vẽ một bát đựng thức ăn có nắp đậy ở trên. Khi đứng bên trái chữ khác, giản thể viết gọn thành 饣; chữ có 饣 thường liên quan đến ăn uống.",
+      "writeAs": "食"
+    },
+    "words": [
+      {
+        "hanzi": "饭店",
+        "pinyin": "fàndiàn",
+        "syllables": [
+          "fàn",
+          "diàn"
+        ],
+        "hanViet": "phạn điếm",
+        "meaning": "nhà hàng, khách sạn",
+        "formation": "饭 = 饣 (ăn) + 反 (phản, gợi âm): cơm. 店 = 广 (mái hiên) + 占 (chiêm, gợi âm): cửa hàng.",
+        "sentences": [
+          {
+            "hanzi": "这个饭店很好。",
+            "pinyin": "Zhège fàndiàn hěn hǎo.",
+            "vi": "Nhà hàng này rất tốt."
+          }
+        ]
+      },
+      {
+        "hanzi": "饿",
+        "pinyin": "è",
+        "syllables": [
+          "è"
+        ],
+        "hanViet": "ngạ",
+        "meaning": "đói",
+        "formation": "饣 (ăn) + 我 (ngã, gợi âm): thèm ăn = đói.",
+        "sentences": [
+          {
+            "hanzi": "我饿了。",
+            "pinyin": "Wǒ è le.",
+            "vi": "Tôi đói rồi."
+          }
+        ]
+      },
+      {
+        "hanzi": "饱",
+        "pinyin": "bǎo",
+        "syllables": [
+          "bǎo"
+        ],
+        "hanViet": "bão",
+        "meaning": "no",
+        "formation": "饣 (ăn) + 包 (bao: bọc, gợi âm): ăn căng bụng = no.",
+        "sentences": [
+          {
+            "hanzi": "我吃饱了。",
+            "pinyin": "Wǒ chī bǎo le.",
+            "vi": "Tôi ăn no rồi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "radical": {
+      "char": "米",
+      "variants": [],
+      "hanViet": "mễ",
+      "pinyin": "mǐ",
+      "meaning": "gạo",
+      "origin": "Chữ tượng hình: vẽ những hạt gạo rơi vãi quanh bông lúa (nét thập ở giữa). Chữ có 米 thường liên quan đến gạo, lương thực.",
+      "writeAs": "米"
+    },
+    "words": [
+      {
+        "hanzi": "米饭",
+        "pinyin": "mǐfàn",
+        "syllables": [
+          "mǐ",
+          "fàn"
+        ],
+        "hanViet": "mễ phạn",
+        "meaning": "cơm",
+        "formation": "米 vẽ hạt gạo quanh bông lúa — chính là bộ hôm nay. 饭 = 饣 (ăn) + 反 (phản, gợi âm): bữa cơm.",
+        "sentences": [
+          {
+            "hanzi": "我要一碗米饭。",
+            "pinyin": "Wǒ yào yì wǎn mǐfàn.",
+            "vi": "Cho tôi một bát cơm."
+          }
+        ]
+      },
+      {
+        "hanzi": "饮料",
+        "pinyin": "yǐnliào",
+        "syllables": [
+          "yǐn",
+          "liào"
+        ],
+        "hanViet": "ẩm liệu",
+        "meaning": "đồ uống",
+        "formation": "料 = 米 (gạo) + 斗 (đấu: cái đấu đong): đong gạo = nguyên liệu. 饮 = 饣 + 欠 (há miệng): uống.",
+        "sentences": [
+          {
+            "hanzi": "你要什么饮料？",
+            "pinyin": "Nǐ yào shénme yǐnliào?",
+            "vi": "Bạn muốn đồ uống gì?"
+          }
+        ]
+      },
+      {
+        "hanzi": "糖",
+        "pinyin": "táng",
+        "syllables": [
+          "táng"
+        ],
+        "hanViet": "đường",
+        "meaning": "đường; kẹo",
+        "formation": "米 (gạo, ngũ cốc) + 唐 (đường, gợi âm): thứ ngọt nấu từ ngũ cốc = đường, kẹo.",
+        "sentences": [
+          {
+            "hanzi": "我不要糖。",
+            "pinyin": "Wǒ bú yào táng.",
+            "vi": "Tôi không lấy đường."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "radical": {
+      "char": "金",
+      "variants": [
+        "钅"
+      ],
+      "hanViet": "kim",
+      "pinyin": "jīn",
+      "meaning": "kim loại",
+      "origin": "Nghĩa gốc là kim loại (đồng); hai chấm bên trong thường được giải thích là những thỏi kim loại. Khi đứng bên trái chữ khác, giản thể viết thành 钅; chữ có 钅 thường chỉ kim loại hoặc đồ bằng kim loại.",
+      "writeAs": "金"
+    },
+    "words": [
+      {
+        "hanzi": "钱",
+        "pinyin": "qián",
+        "syllables": [
+          "qián"
+        ],
+        "hanViet": "tiền",
+        "meaning": "tiền",
+        "formation": "钅 (kim loại) + phần bên phải gợi âm: tiền xu đúc bằng kim loại.",
+        "sentences": [
+          {
+            "hanzi": "钱在桌子上。",
+            "pinyin": "Qián zài zhuōzi shang.",
+            "vi": "Tiền ở trên bàn."
+          }
+        ]
+      },
+      {
+        "hanzi": "银行",
+        "pinyin": "yínháng",
+        "syllables": [
+          "yín",
+          "háng"
+        ],
+        "hanViet": "ngân hàng",
+        "meaning": "ngân hàng",
+        "formation": "银 = 钅 (kim loại) + 艮 (cấn, gợi âm): bạc. 行 ở đây đọc háng: hàng, cửa hiệu. Hiệu bạc = ngân hàng.",
+        "sentences": [
+          {
+            "hanzi": "我去银行。",
+            "pinyin": "Wǒ qù yínháng.",
+            "vi": "Tôi đi ngân hàng."
+          }
+        ]
+      },
+      {
+        "hanzi": "地铁",
+        "pinyin": "dìtiě",
+        "syllables": [
+          "dì",
+          "tiě"
+        ],
+        "hanViet": "địa thiết",
+        "meaning": "tàu điện ngầm",
+        "formation": "铁 = 钅 (kim loại) + 失 (thất, gợi âm): sắt. 地 = 土 (đất) + 也. Đường sắt dưới đất = tàu điện ngầm.",
+        "sentences": [
+          {
+            "hanzi": "我坐地铁去。",
+            "pinyin": "Wǒ zuò dìtiě qù.",
+            "vi": "Tôi đi tàu điện ngầm."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "radical": {
+      "char": "貝",
+      "variants": [
+        "贝"
+      ],
+      "hanViet": "bối",
+      "pinyin": "bèi",
+      "meaning": "vỏ sò (tiền ngày xưa)",
+      "origin": "Chữ tượng hình: vẽ vỏ sò. Thời xưa vỏ sò được dùng làm tiền, nên chữ có 贝 thường liên quan đến tiền bạc, của cải. Giản thể viết gọn thành 贝.",
+      "writeAs": "贝"
+    },
+    "words": [
+      {
+        "hanzi": "贵",
+        "pinyin": "guì",
+        "syllables": [
+          "guì"
+        ],
+        "hanViet": "quý",
+        "meaning": "đắt",
+        "formation": "贝 (vỏ sò, tiền) ở dưới + phần trên gợi âm: nhiều tiền = đắt, quý.",
+        "sentences": [
+          {
+            "hanzi": "太贵了！",
+            "pinyin": "Tài guì le!",
+            "vi": "Đắt quá!"
+          }
+        ]
+      },
+      {
+        "hanzi": "服务员",
+        "pinyin": "fúwùyuán",
+        "syllables": [
+          "fú",
+          "wù",
+          "yuán"
+        ],
+        "hanViet": "phục vụ viên",
+        "meaning": "nhân viên phục vụ",
+        "formation": "员 = 口 ở trên + 贝 ở dưới; dùng chỉ người làm một việc (nhân viên). 服务 (phục vụ) + 员 = người phục vụ.",
+        "sentences": [
+          {
+            "hanzi": "服务员，我要米饭。",
+            "pinyin": "Fúwùyuán, wǒ yào mǐfàn.",
+            "vi": "Anh ơi, cho tôi cơm."
+          }
+        ]
+      },
+      {
+        "hanzi": "比赛",
+        "pinyin": "bǐsài",
+        "syllables": [
+          "bǐ",
+          "sài"
+        ],
+        "hanViet": "tỉ tái",
+        "meaning": "trận đấu, cuộc thi",
+        "formation": "赛 = phần trên (rút từ 塞, gợi âm) + 贝 (của cải): xưa là lễ tạ thần bằng lễ vật, sau thành thi tài. 比 vẽ hai người đứng cạnh nhau = so sánh.",
+        "sentences": [
+          {
+            "hanzi": "我看足球比赛。",
+            "pinyin": "Wǒ kàn zúqiú bǐsài.",
+            "vi": "Tôi xem đá bóng."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "radical": {
+      "char": "車",
+      "variants": [
+        "车"
+      ],
+      "hanViet": "xa",
+      "pinyin": "chē",
+      "meaning": "xe",
+      "origin": "Chữ tượng hình: chữ cổ vẽ cỗ xe nhìn từ trên xuống — hai bánh xe và trục xe. Giản thể viết gọn thành 车; chữ có 车 thường liên quan đến xe cộ.",
+      "writeAs": "车"
+    },
+    "words": [
+      {
+        "hanzi": "出租车",
+        "pinyin": "chūzūchē",
+        "syllables": [
+          "chū",
+          "zū",
+          "chē"
+        ],
+        "hanViet": "xuất tô xa",
+        "meaning": "taxi",
+        "formation": "车 vẽ cỗ xe — chính là bộ hôm nay. 出 = ra. 租 = 禾 (lúa) + 且 (gợi âm): thuê. Xe cho thuê = taxi.",
+        "sentences": [
+          {
+            "hanzi": "我们坐出租车吧。",
+            "pinyin": "Wǒmen zuò chūzūchē ba.",
+            "vi": "Chúng ta đi taxi đi."
+          }
+        ]
+      },
+      {
+        "hanzi": "年轻",
+        "pinyin": "niánqīng",
+        "syllables": [
+          "nián",
+          "qīng"
+        ],
+        "hanViet": "niên khinh",
+        "meaning": "trẻ",
+        "formation": "轻 = 车 (xe) + phần gợi âm: nghĩa gốc là cỗ xe nhẹ, sau là nhẹ. 年 = năm, tuổi. Tuổi còn 'nhẹ' = trẻ.",
+        "sentences": [
+          {
+            "hanzi": "你妈妈很年轻。",
+            "pinyin": "Nǐ māma hěn niánqīng.",
+            "vi": "Mẹ bạn trẻ quá."
+          }
+        ]
+      },
+      {
+        "hanzi": "比较",
+        "pinyin": "bǐjiào",
+        "syllables": [
+          "bǐ",
+          "jiào"
+        ],
+        "hanViet": "tỉ giảo",
+        "meaning": "khá, tương đối; so sánh",
+        "formation": "较 = 车 (xe) + 交 (giao, gợi âm): nghĩa gốc là thanh gỗ trên thùng xe, sau mượn nghĩa so sánh. 比 = so.",
+        "sentences": [
+          {
+            "hanzi": "这个比较便宜。",
+            "pinyin": "Zhège bǐjiào piányi.",
+            "vi": "Cái này rẻ hơn."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "radical": {
+      "char": "馬",
+      "variants": [
+        "马"
+      ],
+      "hanViet": "mã",
+      "pinyin": "mǎ",
+      "meaning": "ngựa",
+      "origin": "Chữ tượng hình: vẽ con ngựa đứng nghiêng, có bờm, chân và đuôi. Giản thể viết gọn thành 马. Trong nhiều chữ, 马 chỉ gợi âm ma, như 吗, 妈.",
+      "writeAs": "马"
+    },
+    "words": [
+      {
+        "hanzi": "骑马",
+        "pinyin": "qímǎ",
+        "syllables": [
+          "qí",
+          "mǎ"
+        ],
+        "hanViet": "kỵ mã",
+        "meaning": "cưỡi ngựa",
+        "formation": "骑 = 马 (ngựa) + 奇 (kỳ, gợi âm qí): cưỡi. 马 = ngựa — chính là bộ hôm nay.",
+        "sentences": [
+          {
+            "hanzi": "我想骑马。",
+            "pinyin": "Wǒ xiǎng qí mǎ.",
+            "vi": "Tôi muốn cưỡi ngựa."
+          }
+        ]
+      },
+      {
+        "hanzi": "马上",
+        "pinyin": "mǎshàng",
+        "syllables": [
+          "mǎ",
+          "shàng"
+        ],
+        "hanViet": "mã thượng",
+        "meaning": "ngay lập tức",
+        "formation": "马 (ngựa) + 上 (trên): đang ở trên lưng ngựa, đi được ngay = ngay lập tức.",
+        "sentences": [
+          {
+            "hanzi": "我马上来！",
+            "pinyin": "Wǒ mǎshàng lái!",
+            "vi": "Tôi đến ngay!"
+          }
+        ]
+      },
+      {
+        "hanzi": "号码",
+        "pinyin": "hàomǎ",
+        "syllables": [
+          "hào",
+          "mǎ"
+        ],
+        "hanViet": "hiệu mã",
+        "meaning": "số (điện thoại, phòng...)",
+        "formation": "码 = 石 (đá) + 马 (mã, gợi âm mǎ): con số, mã số. 号 (hiệu): số hiệu.",
+        "sentences": [
+          {
+            "hanzi": "你的号码是多少？",
+            "pinyin": "Nǐ de hàomǎ shì duōshao?",
+            "vi": "Số của bạn là bao nhiêu?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 31,
+    "radical": {
+      "char": "衣",
+      "variants": [
+        "衤"
+      ],
+      "hanViet": "y",
+      "pinyin": "yī",
+      "meaning": "áo",
+      "origin": "Chữ tượng hình: vẽ chiếc áo có cổ áo và hai vạt áo vắt chéo nhau. Khi đứng bên trái chữ khác, viết thành 衤 (y đứng); chữ có 衤 thường liên quan đến quần áo.",
+      "writeAs": "衣"
+    },
+    "words": [
+      {
+        "hanzi": "衣服",
+        "pinyin": "yīfu",
+        "syllables": [
+          "yī",
+          "fu"
+        ],
+        "hanViet": "y phục",
+        "meaning": "quần áo",
+        "formation": "衣 vẽ chiếc áo — chính là bộ hôm nay. 服 (phục): mặc. 衣服 = quần áo.",
+        "sentences": [
+          {
+            "hanzi": "这件衣服很贵。",
+            "pinyin": "Zhè jiàn yīfu hěn guì.",
+            "vi": "Bộ quần áo này rất đắt."
+          }
+        ]
+      },
+      {
+        "hanzi": "衬衫",
+        "pinyin": "chènshān",
+        "syllables": [
+          "chèn",
+          "shān"
+        ],
+        "hanViet": "sấn sam",
+        "meaning": "áo sơ mi",
+        "formation": "衬 = 衤 (áo) + 寸 (giản thể của phần gợi âm): áo mặc sát người. 衫 = 衤 (áo) + 彡 (sam, gợi âm): áo mỏng. Cả hai chữ đều có 衤.",
+        "sentences": [
+          {
+            "hanzi": "我买了一件衬衫。",
+            "pinyin": "Wǒ mǎi le yí jiàn chènshān.",
+            "vi": "Tôi đã mua một chiếc áo sơ mi."
+          }
+        ]
+      },
+      {
+        "hanzi": "裤子",
+        "pinyin": "kùzi",
+        "syllables": [
+          "kù",
+          "zi"
+        ],
+        "hanViet": "khố tử",
+        "meaning": "cái quần",
+        "formation": "裤 = 衤 (quần áo) + 库 (khố, gợi âm): quần.",
+        "sentences": [
+          {
+            "hanzi": "这条裤子很好看。",
+            "pinyin": "Zhè tiáo kùzi hěn hǎokàn.",
+            "vi": "Cái quần này rất đẹp."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 32,
+    "radical": {
+      "char": "糸",
+      "variants": [
+        "纟"
+      ],
+      "hanViet": "mịch",
+      "pinyin": "mì",
+      "meaning": "sợi tơ",
+      "origin": "Chữ tượng hình: vẽ một bó sợi tơ xoắn lại. Khi đứng bên trái, giản thể viết thành 纟; chữ có 纟 thường liên quan đến tơ, sợi — hoặc việc nối kết.",
+      "writeAs": "纟"
+    },
+    "words": [
+      {
+        "hanzi": "给",
+        "pinyin": "gěi",
+        "syllables": [
+          "gěi"
+        ],
+        "hanViet": "cấp",
+        "meaning": "cho, đưa",
+        "formation": "纟 (sợi tơ) + 合 (hợp, gợi âm): nghĩa gốc là cung cấp đầy đủ, sau là cho, đưa.",
+        "sentences": [
+          {
+            "hanzi": "请给我一杯水。",
+            "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.",
+            "vi": "Cho tôi một cốc nước."
+          }
+        ]
+      },
+      {
+        "hanzi": "已经",
+        "pinyin": "yǐjīng",
+        "syllables": [
+          "yǐ",
+          "jīng"
+        ],
+        "hanViet": "dĩ kinh",
+        "meaning": "đã",
+        "formation": "经 = 纟 (sợi tơ) + phần gợi âm: sợi dọc trên khung cửi, rồi thành nghĩa 'trải qua'. 已 = đã.",
+        "sentences": [
+          {
+            "hanzi": "我已经吃了。",
+            "pinyin": "Wǒ yǐjīng chī le.",
+            "vi": "Tôi ăn rồi."
+          }
+        ]
+      },
+      {
+        "hanzi": "没关系",
+        "pinyin": "méiguānxi",
+        "syllables": [
+          "méi",
+          "guān",
+          "xi"
+        ],
+        "hanViet": "một quan hệ",
+        "meaning": "không sao",
+        "formation": "系 có 糸 (sợi tơ) ở dưới: sợi dây buộc nối = liên hệ. 关 = liên quan. 没 = không. Không có liên quan gì = không sao đâu.",
+        "sentences": [
+          {
+            "hanzi": "没关系！",
+            "pinyin": "Méi guānxi!",
+            "vi": "Không sao đâu!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 33,
+    "radical": {
+      "char": "刀",
+      "variants": [
+        "刂"
+      ],
+      "hanViet": "đao",
+      "pinyin": "dāo",
+      "meaning": "dao",
+      "origin": "Chữ tượng hình: vẽ con dao có cán và lưỡi. Khi đứng bên phải chữ khác, viết thành 刂 (đao đứng); chữ có 刂 thường liên quan đến cắt, chia.",
+      "writeAs": "刀"
+    },
+    "words": [
+      {
+        "hanzi": "到",
+        "pinyin": "dào",
+        "syllables": [
+          "dào"
+        ],
+        "hanViet": "đáo",
+        "meaning": "đến",
+        "formation": "至 (chí: đến) + 刂 (dao, gợi âm dao~dào): đến nơi.",
+        "sentences": [
+          {
+            "hanzi": "我到了！",
+            "pinyin": "Wǒ dào le!",
+            "vi": "Tôi đến rồi!"
+          }
+        ]
+      },
+      {
+        "hanzi": "别",
+        "pinyin": "bié",
+        "syllables": [
+          "bié"
+        ],
+        "hanViet": "biệt",
+        "meaning": "đừng; khác",
+        "formation": "Bên trái vốn là xương (冎) + 刂 (dao): dùng dao lóc thịt khỏi xương = tách ra, chia lìa. Nay còn nghĩa 'đừng'.",
+        "sentences": [
+          {
+            "hanzi": "别走！",
+            "pinyin": "Bié zǒu!",
+            "vi": "Đừng đi!"
+          }
+        ]
+      },
+      {
+        "hanzi": "分钟",
+        "pinyin": "fēnzhōng",
+        "syllables": [
+          "fēn",
+          "zhōng"
+        ],
+        "hanViet": "phân chung",
+        "meaning": "phút",
+        "formation": "分 = 八 (tách ra) + 刀 (dao): dùng dao chia ra. 钟 = 钅 (kim loại) + 中: cái chuông, đồng hồ.",
+        "sentences": [
+          {
+            "hanzi": "等我五分钟。",
+            "pinyin": "Děng wǒ wǔ fēnzhōng.",
+            "vi": "Đợi tôi năm phút."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 34,
+    "radical": {
+      "char": "又",
+      "variants": [],
+      "hanViet": "hựu",
+      "pinyin": "yòu",
+      "meaning": "lại; bàn tay",
+      "origin": "Chữ tượng hình: vẽ bàn tay phải nhìn nghiêng (chỉ thấy ba ngón). Nghĩa gốc là tay phải; về sau mượn để chỉ 'lại, nữa'. Trong giản thể, 又 còn được dùng làm ký hiệu thay cho những phần viết phức tạp (như trong 对, 难, 欢).",
+      "writeAs": "又"
+    },
+    "words": [
+      {
+        "hanzi": "对不起",
+        "pinyin": "duìbuqǐ",
+        "syllables": [
+          "duì",
+          "bu",
+          "qǐ"
+        ],
+        "hanViet": "đối bất khởi",
+        "meaning": "xin lỗi",
+        "formation": "对 = 又 + 寸: giản thể dùng 又 thay phần phức tạp của 對. 起 = 走 + 己: đứng dậy. 对不起 = không dám đối mặt = xin lỗi.",
+        "sentences": [
+          {
+            "hanzi": "对不起，我来晚了。",
+            "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+            "vi": "Xin lỗi, tôi đến muộn."
+          }
+        ]
+      },
+      {
+        "hanzi": "双",
+        "pinyin": "shuāng",
+        "syllables": [
+          "shuāng"
+        ],
+        "hanViet": "song",
+        "meaning": "đôi",
+        "formation": "又 + 又: hai bàn tay. Phồn thể 雙 vẽ bàn tay (又) cầm hai con chim (隹) — một đôi.",
+        "sentences": [
+          {
+            "hanzi": "我要一双筷子。",
+            "pinyin": "Wǒ yào yì shuāng kuàizi.",
+            "vi": "Cho tôi một đôi đũa."
+          }
+        ]
+      },
+      {
+        "hanzi": "难",
+        "pinyin": "nán",
+        "syllables": [
+          "nán"
+        ],
+        "hanViet": "nan",
+        "meaning": "khó",
+        "formation": "又 (giản thể thay phần phức tạp) + 隹 (chuy: chim đuôi ngắn). Phồn thể 難 vốn là tên một loài chim, sau mượn nghĩa 'khó'.",
+        "sentences": [
+          {
+            "hanzi": "汉语难吗？",
+            "pinyin": "Hànyǔ nán ma?",
+            "vi": "Tiếng Trung có khó không?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 35,
+    "radical": {
+      "char": "辵",
+      "variants": [
+        "辶"
+      ],
+      "hanViet": "sước",
+      "pinyin": "chuò",
+      "meaning": "bước đi",
+      "origin": "Chữ cổ ghép 彳 (bước đi trên đường) với 止 (bàn chân): lúc đi lúc dừng. Làm bộ thì viết gọn thành 辶, bao phía dưới bên trái chữ; chữ có 辶 thường liên quan đến đi lại, khoảng cách.",
+      "writeAs": "辶"
+    },
+    "words": [
+      {
+        "hanzi": "这",
+        "pinyin": "zhè",
+        "syllables": [
+          "zhè"
+        ],
+        "hanViet": "giá",
+        "meaning": "đây, này",
+        "formation": "辶 (đi) + 文 (giản thể thay 言 của 這): chỉ chỗ gần mình = đây, này.",
+        "sentences": [
+          {
+            "hanzi": "这是我妈妈。",
+            "pinyin": "Zhè shì wǒ māma.",
+            "vi": "Đây là mẹ tôi."
+          }
+        ]
+      },
+      {
+        "hanzi": "还",
+        "pinyin": "hái",
+        "syllables": [
+          "hái"
+        ],
+        "hanViet": "hoàn",
+        "meaning": "còn, vẫn",
+        "formation": "辶 (đi) + 不 (giản thể thay phần phức tạp của 還): đi trở về = hoàn (trả lại); đọc hái nghĩa là còn, vẫn.",
+        "sentences": [
+          {
+            "hanzi": "你还好吗？",
+            "pinyin": "Nǐ hái hǎo ma?",
+            "vi": "Bạn vẫn ổn chứ?"
+          }
+        ]
+      },
+      {
+        "hanzi": "进",
+        "pinyin": "jìn",
+        "syllables": [
+          "jìn"
+        ],
+        "hanViet": "tiến",
+        "meaning": "vào",
+        "formation": "辶 (đi) + 井 (giản thể thay 隹 của 進): đi về phía trước = tiến vào.",
+        "sentences": [
+          {
+            "hanzi": "请进！",
+            "pinyin": "Qǐng jìn!",
+            "vi": "Mời vào!"
+          }
+        ]
+      },
+      {
+        "hanzi": "远",
+        "pinyin": "yuǎn",
+        "syllables": [
+          "yuǎn"
+        ],
+        "hanViet": "viễn",
+        "meaning": "xa",
+        "formation": "辶 (đi) + 元 (nguyên, gợi âm): đường đi dài = xa.",
+        "sentences": [
+          {
+            "hanzi": "你家远吗？",
+            "pinyin": "Nǐ jiā yuǎn ma?",
+            "vi": "Nhà bạn có xa không?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 36,
+    "radical": {
+      "char": "彳",
+      "variants": [],
+      "hanViet": "xích",
+      "pinyin": "chì",
+      "meaning": "bước chân",
+      "origin": "Là nửa bên trái của chữ 行 (hành) — chữ cổ vẽ ngã tư đường. Chữ có 彳 thường liên quan đến đi lại, đường sá.",
+      "writeAs": "彳"
+    },
+    "words": [
+      {
+        "hanzi": "很",
+        "pinyin": "hěn",
+        "syllables": [
+          "hěn"
+        ],
+        "hanViet": "ngận",
+        "meaning": "rất",
+        "formation": "彳 (bước đi) + 艮 (cấn, gợi âm): nghĩa gốc là bướng, không nghe lời; nay mượn làm 'rất'.",
+        "sentences": [
+          {
+            "hanzi": "我很好。",
+            "pinyin": "Wǒ hěn hǎo.",
+            "vi": "Tôi khỏe."
+          }
+        ]
+      },
+      {
+        "hanzi": "往",
+        "pinyin": "wǎng",
+        "syllables": [
+          "wǎng"
+        ],
+        "hanViet": "vãng",
+        "meaning": "về phía, hướng về",
+        "formation": "彳 (bước đi) + phần bên phải gợi âm: đi tới = về phía.",
+        "sentences": [
+          {
+            "hanzi": "往前走。",
+            "pinyin": "Wǎng qián zǒu.",
+            "vi": "Đi thẳng về phía trước."
+          }
+        ]
+      },
+      {
+        "hanzi": "行",
+        "pinyin": "xíng",
+        "syllables": [
+          "xíng"
+        ],
+        "hanViet": "hành",
+        "meaning": "được, ổn; đi",
+        "formation": "Chữ tượng hình: vẽ ngã tư đường. 彳 chính là nửa bên trái của 行. Nghĩa gốc là đường, đi; trong khẩu ngữ 行 = được, ổn.",
+        "sentences": [
+          {
+            "hanzi": "明天行吗？",
+            "pinyin": "Míngtiān xíng ma?",
+            "vi": "Mai có được không?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 37,
+    "radical": {
+      "char": "艸",
+      "variants": [
+        "艹"
+      ],
+      "hanViet": "thảo",
+      "pinyin": "cǎo",
+      "meaning": "cỏ",
+      "origin": "Chữ tượng hình: vẽ hai khóm cỏ mọc cạnh nhau. Khi đứng trên đầu chữ khác, viết gọn thành 艹 (thảo đầu); chữ có 艹 thường chỉ cây cỏ, hoa, rau.",
+      "writeAs": "艹"
+    },
+    "words": [
+      {
+        "hanzi": "茶",
+        "pinyin": "chá",
+        "syllables": [
+          "chá"
+        ],
+        "hanViet": "trà",
+        "meaning": "trà",
+        "formation": "艹 (cỏ) ở trên + 人 + 木 (cây): lá cây dùng pha nước uống.",
+        "sentences": [
+          {
+            "hanzi": "我喜欢喝茶。",
+            "pinyin": "Wǒ xǐhuan hē chá.",
+            "vi": "Tôi thích uống trà."
+          }
+        ]
+      },
+      {
+        "hanzi": "菜",
+        "pinyin": "cài",
+        "syllables": [
+          "cài"
+        ],
+        "hanViet": "thái",
+        "meaning": "món ăn, rau",
+        "formation": "艹 (cỏ) + 采 (thải: hái, gợi âm): rau hái về = rau, món ăn.",
+        "sentences": [
+          {
+            "hanzi": "这个菜很好吃。",
+            "pinyin": "Zhège cài hěn hǎochī.",
+            "vi": "Món này rất ngon."
+          }
+        ]
+      },
+      {
+        "hanzi": "花",
+        "pinyin": "huā",
+        "syllables": [
+          "huā"
+        ],
+        "hanViet": "hoa",
+        "meaning": "hoa; tiêu (tiền)",
+        "formation": "艹 (cỏ) + 化 (hóa: biến đổi, gợi âm): cây cỏ nở ra = hoa.",
+        "sentences": [
+          {
+            "hanzi": "这花很好看。",
+            "pinyin": "Zhè huā hěn hǎokàn.",
+            "vi": "Hoa này đẹp quá."
+          }
+        ]
+      },
+      {
+        "hanzi": "苹果",
+        "pinyin": "píngguǒ",
+        "syllables": [
+          "píng",
+          "guǒ"
+        ],
+        "hanViet": "bình quả",
+        "meaning": "quả táo",
+        "formation": "苹 = 艹 (cỏ) + 平 (bình, gợi âm). 果 (quả) vẽ trái trên cây (田 trên 木).",
+        "sentences": [
+          {
+            "hanzi": "我要两个苹果。",
+            "pinyin": "Wǒ yào liǎng ge píngguǒ.",
+            "vi": "Tôi muốn hai quả táo."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 38,
+    "radical": {
+      "char": "竹",
+      "variants": [
+        "⺮"
+      ],
+      "hanViet": "trúc",
+      "pinyin": "zhú",
+      "meaning": "tre",
+      "origin": "Chữ tượng hình: vẽ hai cành tre với lá rủ xuống. Khi đứng trên đầu chữ khác, viết thành ⺮ (trúc đầu); chữ có ⺮ thường chỉ đồ làm bằng tre.",
+      "writeAs": "竹"
+    },
+    "words": [
+      {
+        "hanzi": "等",
+        "pinyin": "děng",
+        "syllables": [
+          "děng"
+        ],
+        "hanViet": "đẳng",
+        "meaning": "đợi",
+        "formation": "⺮ (tre) + 寺 (tự, gợi âm): nghĩa gốc là xếp thẻ tre cho bằng nhau = bậc, hạng; sau thêm nghĩa đợi.",
+        "sentences": [
+          {
+            "hanzi": "请等一下。",
+            "pinyin": "Qǐng děng yíxià.",
+            "vi": "Xin đợi một chút."
+          }
+        ]
+      },
+      {
+        "hanzi": "笑",
+        "pinyin": "xiào",
+        "syllables": [
+          "xiào"
+        ],
+        "hanViet": "tiếu",
+        "meaning": "cười",
+        "formation": "⺮ (tre) + 夭 (yêu). Nguồn gốc chưa thống nhất; dễ nhớ: cành tre đung đưa trước gió như người đang cười.",
+        "sentences": [
+          {
+            "hanzi": "她笑了。",
+            "pinyin": "Tā xiào le.",
+            "vi": "Cô ấy cười."
+          }
+        ]
+      },
+      {
+        "hanzi": "笔",
+        "pinyin": "bǐ",
+        "syllables": [
+          "bǐ"
+        ],
+        "hanViet": "bút",
+        "meaning": "cây bút",
+        "formation": "⺮ (tre) + 毛 (mao: lông): cán tre gắn lông = bút lông.",
+        "sentences": [
+          {
+            "hanzi": "我的笔呢？",
+            "pinyin": "Wǒ de bǐ ne?",
+            "vi": "Bút của tôi đâu?"
+          }
+        ]
+      },
+      {
+        "hanzi": "筷子",
+        "pinyin": "kuàizi",
+        "syllables": [
+          "kuài",
+          "zi"
+        ],
+        "hanViet": "khoái tử",
+        "meaning": "đôi đũa",
+        "formation": "筷 = ⺮ (tre) + 快 (khoái, gợi âm): đũa làm bằng tre.",
+        "sentences": [
+          {
+            "hanzi": "你会用筷子吗？",
+            "pinyin": "Nǐ huì yòng kuàizi ma?",
+            "vi": "Bạn biết dùng đũa không?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 39,
+    "radical": {
+      "char": "广",
+      "variants": [],
+      "hanViet": "nghiễm",
+      "pinyin": "yǎn",
+      "meaning": "mái hiên",
+      "origin": "Chữ tượng hình: vẽ mái nhà dựa vào vách núi, chỉ có mái che một bên (mái hiên). Chữ có 广 thường liên quan đến nhà cửa, cửa hàng. 广 đứng một mình là giản thể của 廣 (quảng: rộng), đọc guǎng.",
+      "writeAs": "广"
+    },
+    "words": [
+      {
+        "hanzi": "商店",
+        "pinyin": "shāngdiàn",
+        "syllables": [
+          "shāng",
+          "diàn"
+        ],
+        "hanViet": "thương điếm",
+        "meaning": "cửa hàng",
+        "formation": "店 = 广 (mái hiên) + 占 (chiêm, gợi âm): nơi bày hàng dưới mái hiên. 商 = buôn bán.",
+        "sentences": [
+          {
+            "hanzi": "商店在哪儿？",
+            "pinyin": "Shāngdiàn zài nǎr?",
+            "vi": "Cửa hàng ở đâu?"
+          }
+        ]
+      },
+      {
+        "hanzi": "床",
+        "pinyin": "chuáng",
+        "syllables": [
+          "chuáng"
+        ],
+        "hanViet": "sàng",
+        "meaning": "cái giường",
+        "formation": "广 (mái nhà) + 木 (gỗ): đồ gỗ trong nhà để nằm = giường.",
+        "sentences": [
+          {
+            "hanzi": "这张床很大。",
+            "pinyin": "Zhè zhāng chuáng hěn dà.",
+            "vi": "Cái giường này rất to."
+          }
+        ]
+      },
+      {
+        "hanzi": "应该",
+        "pinyin": "yīnggāi",
+        "syllables": [
+          "yīng",
+          "gāi"
+        ],
+        "hanViet": "ưng cai",
+        "meaning": "nên, cần phải",
+        "formation": "应 = 广 + phần bên trong (giản thể của 應, vốn có 心 ở dưới): đáp lại, nên. 该 = 讠 (lời) + 亥 (hợi, gợi âm): phải, nên.",
+        "sentences": [
+          {
+            "hanzi": "你应该睡觉了。",
+            "pinyin": "Nǐ yīnggāi shuìjiào le.",
+            "vi": "Bạn nên đi ngủ rồi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 40,
+    "radical": {
+      "char": "疒",
+      "variants": [],
+      "hanViet": "nạch",
+      "pinyin": "nè",
+      "meaning": "bệnh tật",
+      "origin": "Chữ cổ vẽ một người nằm trên giường bệnh (cái giường dựng đứng ở bên trái). Chữ có 疒 hầu như đều liên quan đến bệnh tật, đau ốm.",
+      "writeAs": "疒"
+    },
+    "words": [
+      {
+        "hanzi": "生病",
+        "pinyin": "shēngbìng",
+        "syllables": [
+          "shēng",
+          "bìng"
+        ],
+        "hanViet": "sinh bệnh",
+        "meaning": "bị ốm",
+        "formation": "病 = 疒 (bệnh) + 丙 (bính, gợi âm). 生 = sinh ra. 生病 = sinh bệnh = bị ốm.",
+        "sentences": [
+          {
+            "hanzi": "我生病了。",
+            "pinyin": "Wǒ shēngbìng le.",
+            "vi": "Tôi bị ốm rồi."
+          }
+        ]
+      },
+      {
+        "hanzi": "疼",
+        "pinyin": "téng",
+        "syllables": [
+          "téng"
+        ],
+        "hanViet": "đông",
+        "meaning": "đau",
+        "formation": "疒 (bệnh) + 冬 (đông, gợi âm): đau.",
+        "sentences": [
+          {
+            "hanzi": "我头疼。",
+            "pinyin": "Wǒ tóu téng.",
+            "vi": "Tôi đau đầu."
+          }
+        ]
+      },
+      {
+        "hanzi": "瘦",
+        "pinyin": "shòu",
+        "syllables": [
+          "shòu"
+        ],
+        "hanViet": "sấu",
+        "meaning": "gầy",
+        "formation": "疒 (bệnh) + 叟 (tẩu, gợi âm): ốm yếu = gầy.",
+        "sentences": [
+          {
+            "hanzi": "你太瘦了！",
+            "pinyin": "Nǐ tài shòu le!",
+            "vi": "Bạn gầy quá!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 41,
+    "radical": {
+      "char": "阜 / 邑",
+      "variants": [
+        "阝"
+      ],
+      "hanViet": "phụ / ấp",
+      "pinyin": "fù / yì",
+      "meaning": "gò đất (bên trái) / thành ấp (bên phải)",
+      "origin": "Hai bộ khác nhau nhưng cùng viết thành 阝. Đứng bên trái là 阜 (phụ: gò đất, bậc đất); đứng bên phải là 邑 (ấp: thành ấp, vùng đất có người ở).",
+      "writeAs": "阝"
+    },
+    "words": [
+      {
+        "hanzi": "那",
+        "pinyin": "nà",
+        "syllables": [
+          "nà"
+        ],
+        "hanViet": "na",
+        "meaning": "kia, đó",
+        "formation": "Phần bên trái + 阝 bên phải (邑: thành ấp): vốn là tên một vùng đất; nay mượn nghĩa 'kia, đó'.",
+        "sentences": [
+          {
+            "hanzi": "那是什么？",
+            "pinyin": "Nà shì shénme?",
+            "vi": "Kia là cái gì?"
+          }
+        ]
+      },
+      {
+        "hanzi": "哪儿",
+        "pinyin": "nǎr",
+        "syllables": [
+          "nǎ",
+          "r"
+        ],
+        "hanViet": "na nhi",
+        "meaning": "ở đâu",
+        "formation": "哪 = 口 (miệng) + 那 (kia): miệng hỏi 'chỗ kia là chỗ nào?'; 阝 nằm trong 那. 儿 đọc uốn lưỡi r.",
+        "sentences": [
+          {
+            "hanzi": "你去哪儿？",
+            "pinyin": "Nǐ qù nǎr?",
+            "vi": "Bạn đi đâu?"
+          }
+        ]
+      },
+      {
+        "hanzi": "医院",
+        "pinyin": "yīyuàn",
+        "syllables": [
+          "yī",
+          "yuàn"
+        ],
+        "hanViet": "y viện",
+        "meaning": "bệnh viện",
+        "formation": "院 = 阝 bên trái (阜: gò đất, tường đất) + 完 (hoàn, gợi âm): khoảng sân có tường bao. 医 (y): chữa bệnh.",
+        "sentences": [
+          {
+            "hanzi": "他在医院。",
+            "pinyin": "Tā zài yīyuàn.",
+            "vi": "Anh ấy ở bệnh viện."
+          }
+        ]
+      },
+      {
+        "hanzi": "都",
+        "pinyin": "dōu",
+        "syllables": [
+          "dōu"
+        ],
+        "hanViet": "đô",
+        "meaning": "đều, đều là",
+        "formation": "者 (giả, gợi âm) + 阝 bên phải (邑: thành ấp): nghĩa gốc là kinh đô (đọc dū); đọc dōu nghĩa là đều, tất cả.",
+        "sentences": [
+          {
+            "hanzi": "我们都是学生。",
+            "pinyin": "Wǒmen dōu shì xuésheng.",
+            "vi": "Chúng tôi đều là học sinh."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 42,
+    "radical": {
+      "char": "夕",
+      "variants": [],
+      "hanViet": "tịch",
+      "pinyin": "xī",
+      "meaning": "buổi tối",
+      "origin": "Chữ tượng hình: vẽ vầng trăng non (giống 月 bớt một nét) — lúc trăng vừa mọc là buổi tối.",
+      "writeAs": "夕"
+    },
+    "words": [
+      {
+        "hanzi": "名字",
+        "pinyin": "míngzi",
+        "syllables": [
+          "míng",
+          "zi"
+        ],
+        "hanViet": "danh tự",
+        "meaning": "tên",
+        "formation": "名 = 夕 (buổi tối) + 口 (miệng): trời tối không nhìn rõ mặt nên phải gọi tên. 字 = 宀 (mái nhà) + 子 (con): chữ.",
+        "sentences": [
+          {
+            "hanzi": "这是我的名字。",
+            "pinyin": "Zhè shì wǒ de míngzi.",
+            "vi": "Đây là tên tôi."
+          }
+        ]
+      },
+      {
+        "hanzi": "多",
+        "pinyin": "duō",
+        "syllables": [
+          "duō"
+        ],
+        "hanViet": "đa",
+        "meaning": "nhiều",
+        "formation": "Hai chữ 夕 chồng lên nhau: nhiều buổi tối nối tiếp nhau = nhiều.",
+        "sentences": [
+          {
+            "hanzi": "人很多。",
+            "pinyin": "Rén hěn duō.",
+            "vi": "Đông người quá."
+          }
+        ]
+      },
+      {
+        "hanzi": "外",
+        "pinyin": "wài",
+        "syllables": [
+          "wài"
+        ],
+        "hanViet": "ngoại",
+        "meaning": "ngoài, bên ngoài",
+        "formation": "夕 (buổi tối) + 卜 (bốc: bói). Người xưa bói vào buổi sáng; bói vào buổi tối là việc ngoài lệ = ngoài.",
+        "sentences": [
+          {
+            "hanzi": "他在外面。",
+            "pinyin": "Tā zài wàimiàn.",
+            "vi": "Anh ấy ở bên ngoài."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 43,
+    "radical": {
+      "char": "玉",
+      "variants": [
+        "王"
+      ],
+      "hanViet": "ngọc",
+      "pinyin": "yù",
+      "meaning": "ngọc",
+      "origin": "Chữ cổ vẽ ba miếng ngọc xâu trên một sợi dây. Khi đứng bên trái chữ khác, 玉 bỏ chấm, viết giống 王; chữ có bộ này thường liên quan đến ngọc, đồ quý.",
+      "writeAs": "玉"
+    },
+    "words": [
+      {
+        "hanzi": "现在",
+        "pinyin": "xiànzài",
+        "syllables": [
+          "xiàn",
+          "zài"
+        ],
+        "hanViet": "hiện tại",
+        "meaning": "bây giờ",
+        "formation": "现 = 王 (ngọc) + 见 (thấy, gợi âm): ánh ngọc hiện ra = xuất hiện. 在 = ở. Lúc đang hiện ra = bây giờ.",
+        "sentences": [
+          {
+            "hanzi": "现在几点？",
+            "pinyin": "Xiànzài jǐ diǎn?",
+            "vi": "Bây giờ mấy giờ?"
+          }
+        ]
+      },
+      {
+        "hanzi": "玩",
+        "pinyin": "wán",
+        "syllables": [
+          "wán"
+        ],
+        "hanViet": "ngoạn",
+        "meaning": "chơi",
+        "formation": "王 (ngọc) + 元 (nguyên, gợi âm): nghĩa gốc là mân mê ngọc, sau là chơi.",
+        "sentences": [
+          {
+            "hanzi": "我们去玩吧！",
+            "pinyin": "Wǒmen qù wán ba!",
+            "vi": "Chúng mình đi chơi đi!"
+          }
+        ]
+      },
+      {
+        "hanzi": "篮球",
+        "pinyin": "lánqiú",
+        "syllables": [
+          "lán",
+          "qiú"
+        ],
+        "hanViet": "lam cầu",
+        "meaning": "bóng rổ",
+        "formation": "球 = 王 (ngọc) + 求 (cầu, gợi âm): vật tròn như viên ngọc = quả bóng. 篮 = ⺮ (tre) + 监 (gợi âm): cái giỏ.",
+        "sentences": [
+          {
+            "hanzi": "他打篮球。",
+            "pinyin": "Tā dǎ lánqiú.",
+            "vi": "Anh ấy chơi bóng rổ."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 44,
+    "radical": {
+      "char": "石",
+      "variants": [],
+      "hanViet": "thạch",
+      "pinyin": "shí",
+      "meaning": "đá",
+      "origin": "Chữ cổ vẽ hòn đá (口) dưới chân vách núi (厂). Chữ có 石 thường liên quan đến đá và đồ cứng.",
+      "writeAs": "石"
+    },
+    "words": [
+      {
+        "hanzi": "石头",
+        "pinyin": "shítou",
+        "syllables": [
+          "shí",
+          "tou"
+        ],
+        "hanViet": "thạch đầu",
+        "meaning": "hòn đá",
+        "formation": "石 = 厂 (vách núi) + 口 (hòn đá) — chính là bộ hôm nay. 头 đọc nhẹ, là hậu tố.",
+        "sentences": [
+          {
+            "hanzi": "这块石头很大。",
+            "pinyin": "Zhè kuài shítou hěn dà.",
+            "vi": "Hòn đá này rất to."
+          }
+        ]
+      },
+      {
+        "hanzi": "碗",
+        "pinyin": "wǎn",
+        "syllables": [
+          "wǎn"
+        ],
+        "hanViet": "oản",
+        "meaning": "cái bát",
+        "formation": "石 (đá, đồ cứng) + 宛 (uyển, gợi âm): cái bát.",
+        "sentences": [
+          {
+            "hanzi": "我要一个碗。",
+            "pinyin": "Wǒ yào yí ge wǎn.",
+            "vi": "Cho tôi một cái bát."
+          }
+        ]
+      },
+      {
+        "hanzi": "研究",
+        "pinyin": "yánjiū",
+        "syllables": [
+          "yán",
+          "jiū"
+        ],
+        "hanViet": "nghiên cứu",
+        "meaning": "nghiên cứu",
+        "formation": "研 = 石 (đá) + 开 (gợi âm): mài bằng đá = nghiền ngẫm. 究 = 穴 (hang) + 九 (cửu, gợi âm): tìm đến tận cùng.",
+        "sentences": [
+          {
+            "hanzi": "他研究汉语。",
+            "pinyin": "Tā yánjiū Hànyǔ.",
+            "vi": "Anh ấy nghiên cứu tiếng Trung."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 45,
+    "radical": {
+      "char": "雨",
+      "variants": [],
+      "hanViet": "vũ",
+      "pinyin": "yǔ",
+      "meaning": "mưa",
+      "origin": "Chữ tượng hình: nét ngang trên cùng là bầu trời, bên dưới là mây và những hạt mưa rơi xuống. Đứng trên đầu chữ khác, 雨 thường chỉ hiện tượng thời tiết.",
+      "writeAs": "雨"
+    },
+    "words": [
+      {
+        "hanzi": "下雨",
+        "pinyin": "xiàyǔ",
+        "syllables": [
+          "xià",
+          "yǔ"
+        ],
+        "hanViet": "hạ vũ",
+        "meaning": "trời mưa",
+        "formation": "雨: bầu trời ở trên, hạt mưa rơi xuống — chính là bộ hôm nay. 下 = xuống. Mưa rơi xuống = trời mưa.",
+        "sentences": [
+          {
+            "hanzi": "明天下雨吗？",
+            "pinyin": "Míngtiān xià yǔ ma?",
+            "vi": "Mai có mưa không?"
+          }
+        ]
+      },
+      {
+        "hanzi": "雪",
+        "pinyin": "xuě",
+        "syllables": [
+          "xuě"
+        ],
+        "hanViet": "tuyết",
+        "meaning": "tuyết",
+        "formation": "雨 (mưa) + 彐 (rút gọn từ 彗 'cái chổi', gợi âm): thứ rơi từ trời có thể quét đi = tuyết.",
+        "sentences": [
+          {
+            "hanzi": "下雪了！",
+            "pinyin": "Xià xuě le!",
+            "vi": "Tuyết rơi rồi!"
+          }
+        ]
+      },
+      {
+        "hanzi": "需要",
+        "pinyin": "xūyào",
+        "syllables": [
+          "xū",
+          "yào"
+        ],
+        "hanViet": "nhu yếu",
+        "meaning": "cần",
+        "formation": "需 = 雨 (mưa) + 而 (nhi, gợi âm): gặp mưa phải dừng lại chờ — chờ cái cần. 要 = muốn, cần.",
+        "sentences": [
+          {
+            "hanzi": "你需要什么？",
+            "pinyin": "Nǐ xūyào shénme?",
+            "vi": "Bạn cần gì?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 46,
+    "radical": {
+      "char": "見",
+      "variants": [
+        "见"
+      ],
+      "hanViet": "kiến",
+      "pinyin": "jiàn",
+      "meaning": "thấy",
+      "origin": "Chữ cổ vẽ con mắt (目) đặt trên một người (儿): người đang mở mắt nhìn. Giản thể viết gọn thành 见; chữ có 见 thường liên quan đến nhìn, thấy.",
+      "writeAs": "见"
+    },
+    "words": [
+      {
+        "hanzi": "再见",
+        "pinyin": "zàijiàn",
+        "syllables": [
+          "zài",
+          "jiàn"
+        ],
+        "hanViet": "tái kiến",
+        "meaning": "tạm biệt",
+        "formation": "见: phồn thể 見 = 目 (mắt) + 儿 (người) — người mở mắt nhìn = thấy, gặp; giản thể viết gọn thành 见. 再 = lại. Gặp lại = tạm biệt.",
+        "sentences": [
+          {
+            "hanzi": "再见，妈妈！",
+            "pinyin": "Zàijiàn, māma!",
+            "vi": "Tạm biệt mẹ!"
+          }
+        ]
+      },
+      {
+        "hanzi": "觉得",
+        "pinyin": "juéde",
+        "syllables": [
+          "jué",
+          "de"
+        ],
+        "hanViet": "giác đắc",
+        "meaning": "cảm thấy, thấy rằng",
+        "formation": "觉 = phần trên (rút gọn) + 见 (thấy): nhận ra, cảm thấy. 得 = 彳 (bước đi) + phần bên phải: đạt được.",
+        "sentences": [
+          {
+            "hanzi": "我觉得很好。",
+            "pinyin": "Wǒ juéde hěn hǎo.",
+            "vi": "Tôi thấy rất tốt."
+          }
+        ]
+      },
+      {
+        "hanzi": "电视",
+        "pinyin": "diànshì",
+        "syllables": [
+          "diàn",
+          "shì"
+        ],
+        "hanViet": "điện thị",
+        "meaning": "ti vi",
+        "formation": "视 = 礻 (thị, gợi âm) + 见 (thấy): nhìn. 电 = điện. Nhìn bằng điện = truyền hình.",
+        "sentences": [
+          {
+            "hanzi": "我想看电视。",
+            "pinyin": "Wǒ xiǎng kàn diànshì.",
+            "vi": "Tôi muốn xem ti vi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 47,
+    "radical": {
+      "char": "攴",
+      "variants": [
+        "攵"
+      ],
+      "hanViet": "phộc",
+      "pinyin": "pū",
+      "meaning": "đánh nhẹ, hành động",
+      "origin": "Chữ cổ vẽ bàn tay (又) cầm một cây gậy nhỏ: gõ, đánh nhẹ. Khi đứng bên phải chữ khác, thường viết thành 攵; chữ có 攵 thường chỉ hành động, việc làm.",
+      "writeAs": "攵"
+    },
+    "words": [
+      {
+        "hanzi": "教室",
+        "pinyin": "jiàoshì",
+        "syllables": [
+          "jiào",
+          "shì"
+        ],
+        "hanViet": "giáo thất",
+        "meaning": "phòng học",
+        "formation": "教 = phần bên trái (爻 + 子: trẻ con học tính đếm) + 攵 (tay cầm roi): thầy dạy trò. 室 = 宀 (mái nhà) + 至: căn phòng.",
+        "sentences": [
+          {
+            "hanzi": "我们在教室。",
+            "pinyin": "Wǒmen zài jiàoshì.",
+            "vi": "Chúng tôi ở trong lớp."
+          }
+        ]
+      },
+      {
+        "hanzi": "数学",
+        "pinyin": "shùxué",
+        "syllables": [
+          "shù",
+          "xué"
+        ],
+        "hanViet": "số học",
+        "meaning": "môn toán",
+        "formation": "数 = 娄 (lâu, gợi âm) + 攵 (tay cầm que): gõ que để đếm = đếm, số. 学 = học.",
+        "sentences": [
+          {
+            "hanzi": "我喜欢数学。",
+            "pinyin": "Wǒ xǐhuan shùxué.",
+            "vi": "Tôi thích môn toán."
+          }
+        ]
+      },
+      {
+        "hanzi": "放",
+        "pinyin": "fàng",
+        "syllables": [
+          "fàng"
+        ],
+        "hanViet": "phóng",
+        "meaning": "đặt, để; thả",
+        "formation": "方 (phương, gợi âm) + 攵 (tay cầm gậy): xua đi = thả ra, buông, đặt.",
+        "sentences": [
+          {
+            "hanzi": "放在桌子上。",
+            "pinyin": "Fàng zài zhuōzi shang.",
+            "vi": "Để lên bàn."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "day": 48,
+    "radical": {
+      "char": "欠",
+      "variants": [],
+      "hanViet": "khiếm",
+      "pinyin": "qiàn",
+      "meaning": "thiếu; há miệng",
+      "origin": "Chữ tượng hình: vẽ một người đang há to miệng (ngáp, thở ra). Chữ có 欠 thường liên quan đến miệng: hát, cười, thở.",
+      "writeAs": "欠"
+    },
+    "words": [
+      {
+        "hanzi": "喜欢",
+        "pinyin": "xǐhuan",
+        "syllables": [
+          "xǐ",
+          "huan"
+        ],
+        "hanViet": "hỷ hoan",
+        "meaning": "thích",
+        "formation": "欢 = 又 (giản thể thay phần phức tạp của 歡) + 欠 (người há miệng): há miệng cười = vui. 喜 = cái trống + 口 (miệng): đánh trống ca hát = vui mừng.",
+        "sentences": [
+          {
+            "hanzi": "我喜欢你。",
+            "pinyin": "Wǒ xǐhuan nǐ.",
+            "vi": "Tôi thích bạn."
+          }
+        ]
+      },
+      {
+        "hanzi": "唱歌",
+        "pinyin": "chànggē",
+        "syllables": [
+          "chàng",
+          "gē"
+        ],
+        "hanViet": "xướng ca",
+        "meaning": "hát",
+        "formation": "歌 = 哥 (ca, gợi âm) + 欠 (há miệng): hát. 唱 = 口 (miệng) + 昌 (xương, gợi âm): hát.",
+        "sentences": [
+          {
+            "hanzi": "她很喜欢唱歌。",
+            "pinyin": "Tā hěn xǐhuan chàng gē.",
+            "vi": "Cô ấy rất thích hát."
+          }
+        ]
+      },
+      {
+        "hanzi": "次",
+        "pinyin": "cì",
+        "syllables": [
+          "cì"
+        ],
+        "hanViet": "thứ",
+        "meaning": "lần",
+        "formation": "冫 (hai chấm) + 欠 (người há miệng). Nghĩa gốc chưa thống nhất (thường giải thích là ngừng nghỉ); nay dùng chỉ 'lần, thứ tự'.",
+        "sentences": [
+          {
+            "hanzi": "我去过一次。",
+            "pinyin": "Wǒ qù guo yí cì.",
+            "vi": "Tôi đã đi một lần."
+          }
+        ]
+      }
+    ]
+  }
+]
