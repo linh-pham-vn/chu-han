@@ -1,6 +1,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import HanziWriter from 'hanzi-writer';
 import { charDataLoader } from '../lib/strokes';
+import { attachBrush } from '../lib/brush';
 
 /**
  * show    – the character, static (tap to animate)
@@ -24,6 +25,7 @@ export const Writer = forwardRef<WriterHandle, Props>(function Writer(
   { char, size, mode, grid = true, onMistake, onComplete },
   ref,
 ) {
+  const pad = useRef<HTMLDivElement>(null);
   const host = useRef<HTMLDivElement>(null);
   const writer = useRef<HanziWriter | null>(null);
   const cbs = useRef({ onMistake, onComplete });
@@ -40,16 +42,18 @@ export const Writer = forwardRef<WriterHandle, Props>(function Writer(
       showOutline: mode === 'animate' || mode === 'trace',
       strokeColor: '#1f1d1a',
       outlineColor: '#e3ddd2',
-      drawingColor: '#3a3631',
+      // The learner's ink is painted by attachBrush; Hanzi Writer's own thin line stays invisible.
+      drawingColor: 'rgba(0,0,0,0)',
       highlightColor: '#c0503d',
-      drawingWidth: Math.max(5, Math.round(size / 45)),
       strokeAnimationSpeed: 1,
       delayBetweenStrokes: 220,
       charDataLoader,
     });
     writer.current = w;
     if (mode === 'animate') w.animateCharacter();
+    let detachBrush: (() => void) | undefined;
     if (mode === 'trace' || mode === 'recall') {
+      detachBrush = attachBrush(pad.current!, size);
       w.quiz({
         showHintAfterMisses: mode === 'trace' ? 1 : 3,
         onMistake: () => cbs.current.onMistake?.(),
@@ -57,6 +61,7 @@ export const Writer = forwardRef<WriterHandle, Props>(function Writer(
       });
     }
     return () => {
+      detachBrush?.();
       w.cancelQuiz();
       writer.current = null;
       node.innerHTML = '';
@@ -77,7 +82,7 @@ export const Writer = forwardRef<WriterHandle, Props>(function Writer(
   );
 
   return (
-    <div className={`writer${mode === 'trace' || mode === 'recall' ? ' drawing' : ''}`} style={{ width: size, height: size }}>
+    <div ref={pad} className={`writer${mode === 'trace' || mode === 'recall' ? ' drawing' : ''}`} style={{ width: size, height: size }}>
       {grid && (
         <svg className="grid" viewBox="0 0 100 100" aria-hidden="true">
           <rect x="0.5" y="0.5" width="99" height="99" />
